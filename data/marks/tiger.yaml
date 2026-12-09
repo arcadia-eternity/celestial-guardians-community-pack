@@ -1,0 +1,42 @@
+- id: mark_ability_badao
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+    - ability
+  behaviors:
+    - useId: priority-and-sure-hit-on-entry-round
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: priority-and-sure-hit-on-entry-round
+- id: mark_emblem_boming
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+    - emblem
+  behaviors:
+    - useId: gain-thirty-rage-at-one-hp
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: gain-thirty-rage-at-one-hp
+- id: mark_danchanxinjing
+  config:
+    duration: 5
+    durationClock: { kind: globalRound }
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+    - useId: force-incoming-attacks-to-hit-and-prevent-crits
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: force-incoming-attacks-to-hit-and-prevent-crits

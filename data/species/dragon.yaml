@@ -1,0 +1,307 @@
+- id: pet_safei
+  num: 379
+  element: Flying
+  baseStats:
+    hp: 80
+    atk: 114
+    def: 110
+    spa: 120
+    spd: 112
+    spe: 109
+  heightRange:
+    - 17
+    - 23
+  weightRange:
+    - 6
+    - 11
+  genderRatio:
+    - 5
+    - 5
+  ability:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_ability_buqu
+  emblem:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_emblem_juexi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_mengji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_fuchong
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_panxuan_tegong
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_konghejianxiao
+      level: 14
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jieshituxi
+      level: 21
+      hidden: false
+- id: pet_salong
+  num: 380
+  element: Flying
+  baseStats:
+    hp: 120
+    atk: 139
+    def: 140
+    spa: 150
+    spd: 137
+    spe: 134
+  heightRange:
+    - 50
+    - 55
+  weightRange:
+    - 41
+    - 46
+  genderRatio:
+    - 5
+    - 5
+  ability:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_ability_buqu
+  emblem:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_emblem_juexi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_mengji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_fuchong
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_panxuan_tegong
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_konghejianxiao
+      level: 14
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jieshituxi
+      level: 21
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_songyong
+      level: 26
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_qianggonglianxi
+      level: 31
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jufengshan
+      level: 36
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jianyikongxi
+      level: 41
+      hidden: false
+- id: pet_safeilong
+  num: 381
+  element: Flying
+  baseStats:
+    hp: 180
+    atk: 164
+    def: 170
+    spa: 180
+    spd: 162
+    spe: 159
+  heightRange:
+    - 96
+    - 101
+  weightRange:
+    - 94
+    - 99
+  genderRatio:
+    - 5
+    - 5
+  ability:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_ability_buqu
+  emblem:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_emblem_juexi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_mengji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_fuchong
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_panxuan_tegong
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_konghejianxiao
+      level: 14
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jieshituxi
+      level: 21
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_songyong
+      level: 26
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_qianggonglianxi
+      level: 31
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jufengshan
+      level: 36
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jianyikongxi
+      level: 41
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_juedituxi
+      level: 46
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_wuzhuang
+      level: 51
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_suodingzhuiji
+      level: 56
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_dakongyi
+      level: 60
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_qiangshituxi
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_xunubaofa
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_dikongtuxi
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_shanyitouxi
+      level: 60
+      hidden: true

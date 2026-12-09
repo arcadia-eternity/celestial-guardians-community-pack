@@ -1,0 +1,154 @@
+name: Release content pack
+# Run from the source branch. The verified archive is committed to the release branch and tagged v<version>;
+# Git dependencies such as git+https://github.com/<owner>/<repo>.git#semver:^1.0.0 install that commit.
+on:
+  workflow_dispatch:
+    inputs:
+      source_commit:
+        description: Source commit verified by the desktop
+        type: string
+        required: false
+      expected_integrity:
+        description: SHA-512 integrity of the desktop release archive
+        type: string
+        required: false
+      publish_github_release:
+        description: Attach the verified archive to a GitHub Release
+        type: boolean
+        default: false
+      publish_npm:
+        description: Publish the verified archive to npm
+        type: boolean
+        default: false
+permissions: {}
+concurrency:
+  group: release-pack-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      source: ${{ steps.version.outputs.source }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Select the release version
+        id: version
+        env:
+          SOURCE_COMMIT: ${{ inputs.source_commit }}
+          EXPECTED_INTEGRITY: ${{ inputs.expected_integrity }}
+        run: |
+          test "$GITHUB_REF_TYPE" = branch && test "$GITHUB_REF_NAME" != release || { echo "::error::Run from the source branch."; exit 1; }
+          test -f package-lock.json || { echo "::error::Commit package-lock.json before releasing."; exit 1; }
+          source=$(git rev-parse HEAD)
+          test -z "$SOURCE_COMMIT" || test "$source" = "$SOURCE_COMMIT" || { echo "::error::The source branch moved after verification."; exit 1; }
+          version=$(node -p 'require("./package.json").version')
+          existing=$(git ls-remote --refs origin "refs/tags/v$version")
+          if [ -n "$existing" ]; then
+            if [ -n "$SOURCE_COMMIT$EXPECTED_INTEGRITY" ]; then
+              echo "::error::v$version is already released. Raise the version and verify the new archive."
+              exit 1
+            fi
+            npm version patch --no-git-tag-version --ignore-scripts
+            version=$(node -p 'require("./package.json").version')
+            existing=$(git ls-remote --refs origin "refs/tags/v$version")
+            test -z "$existing" || { echo "::error::v$version is also released. Set an unused version on the source branch."; exit 1; }
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- package.json package-lock.json
+            git commit -m "Bump version to $version"
+            git push origin "HEAD:$GITHUB_REF"
+            source=$(git rev-parse HEAD)
+          fi
+          echo "source=$source" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: prepare
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.prepare.outputs.source }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify release archive
+        env:
+          EXPECTED_INTEGRITY: ${{ inputs.expected_integrity }}
+        run: node .github/scripts/verify-release.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: content-pack
+          path: release-output/
+          if-no-files-found: error
+  release:
+    needs: [prepare, verify]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.prepare.outputs.source }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - uses: actions/download-artifact@v4
+        with:
+          name: content-pack
+          path: release-output
+      - run: cd release-output && sha512sum -c SHA512SUMS
+      - name: Commit to the release branch and tag the version
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          npx --offline arcadia-content release git release-output/*.tgz --push
+  github:
+    if: inputs.publish_github_release
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: content-pack
+      - run: sha512sum -c SHA512SUMS
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$(tar -xOf ./*.tgz package/package.json | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8")).version')"
+          gh release create "$tag" ./*.tgz SHA512SUMS --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
+  npm:
+    if: inputs.publish_npm
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: content-pack
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: sha512sum -c SHA512SUMS
+      - name: Check npm repository identity
+        run: |
+          tar -xOf ./*.tgz package/package.json | node --input-type=commonjs -e '
+            const {repository} = JSON.parse(require("node:fs").readFileSync(0, "utf8"))
+            const actual = repository?.url?.replace(/^git\+/, "").replace(/\.git$/, "")
+            if (actual !== process.env.GITHUB_SERVER_URL + "/" + process.env.GITHUB_REPOSITORY)
+              throw Error("Set package.json repository.url to the HTTPS address of this GitHub repository")
+          '
+      - run: npm publish ./*.tgz --ignore-scripts --access public --registry=https://registry.npmjs.org/

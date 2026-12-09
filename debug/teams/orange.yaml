@@ -1,0 +1,54 @@
+schemaVersion: 1
+id: orange
+name: 青龙与朱雀
+team:
+  - name: 萨菲隆
+    species: celestial-guardians-community:pet_safeilong
+    level: 100
+    nature: Hardy
+    skills:
+      - celestial-guardians-community:skill_jufengshan
+      - celestial-guardians-community:skill_suodingzhuiji
+      - celestial-guardians-community:skill_dikongtuxi
+      - celestial-guardians-community:skill_dakongyi
+    evs:
+      hp: 0
+      atk: 0
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 0
+    ivs:
+      hp: 31
+      atk: 31
+      def: 31
+      spa: 31
+      spd: 31
+      spe: 31
+    ability: celestial-guardians-community:mark_ability_buqu
+    emblem: celestial-guardians-community:mark_emblem_juexi
+  - name: 艾妮维娅
+    species: celestial-guardians-community:pet_ainiweiya
+    level: 100
+    nature: Hardy
+    skills:
+      - celestial-guardians-community:skill_guixiumangzhong
+      - celestial-guardians-community:skill_huoqueling
+      - celestial-guardians-community:skill_shenghuoling
+      - celestial-guardians-community:skill_liuyushenghuoyan
+    evs:
+      hp: 0
+      atk: 0
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 0
+    ivs:
+      hp: 31
+      atk: 31
+      def: 31
+      spa: 31
+      spd: 31
+      spe: 31
+    ability: celestial-guardians-community:mark_ability_shenghuo
+    emblem: celestial-guardians-community:mark_emblem_lingyan

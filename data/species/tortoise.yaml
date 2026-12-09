@@ -1,0 +1,293 @@
+- id: pet_hade
+  num: 416
+  element: Psychic
+  baseStats:
+    hp: 84
+    atk: 120
+    def: 120
+    spa: 117
+    spd: 119
+    spe: 95
+  heightRange:
+    - 20
+    - 25
+  weightRange:
+    - 13
+    - 18
+  genderRatio:
+    - 0
+    - 10
+  ability:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_ability_beici
+  emblem:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_emblem_xuexi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_chongzhuang
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_zhongji
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_zhuangjia
+      level: 9
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jiancibeijia
+      level: 13
+      hidden: false
+- id: pet_hadela
+  num: 417
+  element: Psychic
+  baseStats:
+    hp: 124
+    atk: 150
+    def: 145
+    spa: 142
+    spd: 144
+    spe: 120
+  heightRange:
+    - 32
+    - 37
+  weightRange:
+    - 56
+    - 61
+  genderRatio:
+    - 0
+    - 10
+  ability:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_ability_beici
+  emblem:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_emblem_xuexi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_chongzhuang
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_zhongji
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_zhuangjia
+      level: 9
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jiancibeijia
+      level: 13
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jianesiyao
+      level: 18
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_linweichanrao
+      level: 23
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_yuanqihuidang
+      level: 28
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_yuanqichongzhuang
+      level: 33
+      hidden: false
+- id: pet_hadelasi
+  num: 418
+  element: Psychic
+  baseStats:
+    hp: 184
+    atk: 180
+    def: 170
+    spa: 167
+    spd: 169
+    spe: 145
+  heightRange:
+    - 74
+    - 79
+  weightRange:
+    - 95
+    - 100
+  genderRatio:
+    - 0
+    - 10
+  ability:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_ability_beici
+  emblem:
+    - $ref:
+        projectId: celestial-guardians-community
+        kind: mark
+        id: mark_emblem_xuexi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_chongzhuang
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: base
+          kind: skill
+          id: skill_zhongji
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_zhuangjia
+      level: 9
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jiancibeijia
+      level: 13
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_jianesiyao
+      level: 18
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_linweichanrao
+      level: 23
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_yuanqihuidang
+      level: 28
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_yuanqichongzhuang
+      level: 33
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_yuanqizhuanhuan
+      level: 38
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_xuandichongfeng
+      level: 43
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_quansuo
+      level: 48
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_xuanyunyingjia
+      level: 53
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_qiankundanuoyi
+      level: 60
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_shaqichongzhuang
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_xuanzhijinghua
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_quansuogunci
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: skill
+          id: skill_shunxuebeici
+      level: 60
+      hidden: true

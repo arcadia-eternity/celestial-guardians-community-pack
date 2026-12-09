@@ -1,0 +1,189 @@
+skill_siken:
+  name: 撕啃
+  description: 5%弱化对手物防1级
+skill_zhanhou:
+  name: 战吼
+  description: 强化自身物攻1级
+skill_baqi:
+  name: 霸气
+  description: 使对手获得<mark>celestial-guardians-community:mark_danchanxinjing</mark>
+skill_fenlizhuiji:
+  name: 奋力追击
+  description: 先出手时暴击率增加50%
+skill_bianxiangtuxi:
+  name: 变相突袭
+  description: 先出手时附加对手最大体力13%的伤害 不超过自身最大体力
+skill_huxiao:
+  name: 虎啸
+  description: 强化自身物防1级 对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时额外强化自身物攻1级
+skill_xunumanxi:
+  name: 蓄怒蛮袭
+  description: 后出手时恢复自身30点怒气
+skill_yemanchandou:
+  name: 野蛮缠斗
+  description: 后出手时附加对手造成的35%伤害
+skill_lizhaosilie:
+  name: 利爪撕裂
+  description: 对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时造成伤害不低于100点
+skill_fenlipoji:
+  name: 奋力迫击
+  description: 对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时无视对手双防强化
+skill_menghuyizhi:
+  name: 猛虎意志
+  description: 使自身获得<mark>mark_mianyiruohua</mark>
+skill_batianhuxiaoji:
+  name: 霸天虎啸击
+  description: <guaranteedHit>必中</guaranteedHit> 10%使对手获得50点<mark>mark_liuxie</mark>
+skill_wangmingzhuiji:
+  name: 亡命追击
+  description: 体力＜25%时威力2倍
+skill_baonupanju:
+  name: 暴怒盘踞
+  description: 怒气＞70点时恢复自身最大体力的17%
+skill_shixueboji:
+  name: 嗜血搏击
+  description: 恢复造成伤害25%的体力
+skill_pinsiyibo:
+  name: 拼死一搏
+  description: 先制+1 无视Miss使自身体力为1点 体力为1点时无效
+skill_panxuan_tegong:
+  name: 盘旋
+  description: 强化自身特攻1级
+skill_konghejianxiao:
+  name: 恐吓尖啸
+  description: 使对手获得<mark>celestial-guardians-community:mark_fudan</mark>
+skill_jieshituxi:
+  name: 借势突袭
+  description: 对手具有<mark>celestial-guardians-community:mark_fudan</mark>时增加40点威力
+skill_songyong:
+  name: 怂恿
+  description: 使对手获得<mark>celestial-guardians-community:mark_songyong</mark>
+skill_qianggonglianxi:
+  name: 强攻连袭
+  description: 对手每级强化使连击数+1 最多4次
+skill_jufengshan:
+  name: 飓风闪
+  description: 使对手获得25点<mark>mark_mingzhongxiajiang_5_rounds</mark>
+skill_jianyikongxi:
+  name: 尖翼空袭
+  description: 自身每级弱化增加30点威力 最多4次
+skill_juedituxi:
+  name: 绝地突袭
+  description: 先制+1
+skill_wuzhuang:
+  name: 武装
+  description: 强化自身特攻物防1级
+skill_suodingzhuiji:
+  name: 锁定追击
+  description: 对手具有<mark>celestial-guardians-community:mark_fudan</mark>时必中
+skill_dakongyi:
+  name: 大空翼
+  description: 必中 5%使对手<mark>mark_hunluan</mark>
+skill_qiangshituxi:
+  name: 强势突袭
+  description: 对手具有<mark>celestial-guardians-community:mark_fudan</mark>时暴击率增加35%
+skill_xunubaofa:
+  name: 蓄怒爆发
+  description: 自身每级弱化恢复自身20点怒气
+skill_dikongtuxi:
+  name: 低空突袭
+  description: 具有速度弱化时先制+1且必中
+skill_shanyitouxi:
+  name: 闪翼偷袭
+  description: 恢复自身50点体力
+skill_zhuangjia:
+  name: 装甲
+  description: 强化自身物攻1级
+skill_jiancibeijia:
+  name: 尖刺背甲
+  description: 使自身获得<mark>celestial-guardians-community:mark_jiancibeijia</mark>
+skill_jianesiyao:
+  name: 尖颚撕咬
+  description: 具有<mark>celestial-guardians-community:mark_jiancibeijia</mark>时增加40点威力
+skill_linweichanrao:
+  name: 鳞尾缠绕
+  description: 后出手时使对手获得50点<mark>mark_liuxie</mark>
+skill_yuanqihuidang:
+  name: 元气回荡
+  description: 使自身获得<mark>celestial-guardians-community:mark_yuanqihuidang</mark>
+skill_yuanqichongzhuang:
+  name: 元气冲撞
+  description: 附加怒气值百分比的暴击率
+skill_yuanqizhuanhuan:
+  name: 元气转换
+  description: 使自身获得75点<mark>celestial-guardians-community:mark_sudujiangdi</mark>并恢复75点体力
+skill_xuandichongfeng:
+  name: 玄地冲锋
+  description: 必中
+skill_quansuo:
+  name: 蜷缩
+  description: 强化自身双防1级
+skill_xuanyunyingjia:
+  name: 玄云硬甲
+  description: 解除自身弱化并获得异常免疫
+skill_qiankundanuoyi:
+  name: 乾坤大挪移
+  description: 必中 5%使对手<mark>mark_hunmi</mark>
+skill_shaqichongzhuang:
+  name: 煞气冲撞
+  description: 附加空白怒气值百分比的暴击率
+skill_xuanzhijinghua:
+  name: 玄之净化
+  description: 清除对手强化
+skill_quansuogunci:
+  name: 蜷缩滚刺
+  description: 连击2次 自身每级防御类强化使连击数+1 最多5次
+skill_shunxuebeici:
+  name: 吮血背刺
+  description: 恢复造成伤害25%的体力
+skill_chiyan:
+  name: 赤炎
+  description: 10%弱化对手特防1级
+skill_huoyin:
+  name: 火印
+  description: 10%弱化对手特攻1级
+skill_jingxiulieyan:
+  name: 井宿烈焰
+  description: 造成伤害＜对手时使对手<mark>mark_shaoshang</mark>
+skill_guixiumangzhong:
+  name: 鬼宿盲众
+  description: 连击2~5次 连击数＜4时无视Miss恢复自身最大体力的17%
+skill_liuxiuhuohui:
+  name: 柳宿火喙
+  description: 连击2~5次 连击数＜4时无视Miss强化自身特攻1级
+skill_xingxiujinjing:
+  name: 星宿金睛
+  description: 清除对手强化
+skill_zhangxiuzhiyan:
+  name: 张宿炙炎
+  description: 连击2~5次 连击数＜4时弱化对手速度1级
+skill_yixiuchiyu:
+  name: 翼宿炽羽
+  description: 连击2~5次 连击数＜4时弱化对手物攻1级
+skill_zhenxiucaiwei:
+  name: 轸宿彩尾
+  description: 连击2~5次 连击数＜4时无视Miss强化自身速度1级
+skill_huoqueling:
+  name: 火雀灵
+  description: 使对手获得<mark>celestial-guardians-community:mark_huoqueling</mark>
+skill_huolingnufang:
+  name: 火翎怒放
+  description: 附加自身怒气值的固伤
+skill_ranshaolinghun:
+  name: 燃烧灵魂
+  description: 先制+1
+skill_liuyushenghuoyan:
+  name: 六狱圣火焰
+  description: <guaranteedHit>必中</guaranteedHit> 10%使自身获得<mark>celestial-guardians-community:mark_lianji_xiayicigongji</mark>
+skill_shenghuoling:
+  name: 圣火令
+  description: 恢复自身最大体力的25%
+skill_yanleiyu:
+  name: 焰雷狱
+  description: 连击2~5次 连击数＜4时无视Miss恢复自身30点怒气
+skill_lieyanjuexing:
+  name: 烈焰觉醒
+  description: 强化自身特攻物防1级
+skill_shengmingfenhua:
+  name: 生命焚化
+  description: 先制+2 体力＜50%时降至1点并附加等量的威力

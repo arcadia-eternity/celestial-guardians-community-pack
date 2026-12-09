@@ -1,0 +1,48 @@
+mark_danchanxinjing:
+  name: 胆颤心惊
+  description: 无法闪避攻击技能且无法暴击
+mark_ability_badao:
+  name: 霸道
+  description: 出场首回合先制+1且<guaranteedHit>必中</guaranteedHit>
+mark_emblem_boming:
+  name: 搏命
+  description: 体力为1时恢复自身30点怒气
+mark_ability_buqu:
+  name: 不屈
+  description: 具有弱化时受到伤害减少20%
+mark_emblem_juexi:
+  name: 绝袭
+  description: 对手具有强化时自身造成伤害增加15%
+mark_fudan:
+  name: 负担
+  description: 非必杀增加5点怒气消耗
+mark_songyong:
+  name: 怂恿
+  description: 暴击时弱化自身双攻1级
+mark_ability_beici:
+  name: 背刺
+  description: 受到伤害＞100点时30%弱化对手双攻中的1级
+mark_emblem_xuexi:
+  name: 血袭
+  description: 造成伤害＜100点时恢复自身30点体力
+mark_jiancibeijia:
+  name: 尖刺背甲
+  description: 后出手时反弹受到伤害的25% 上限600点
+mark_yuanqihuidang:
+  name: 元气回荡
+  description: 恢复受到伤害50%的怒气
+mark_sudujiangdi:
+  name: 速度降低
+  description: 当回合速度值降低75点
+mark_ability_shenghuo:
+  name: 圣火
+  description: 战败时使对手<mark>mark_shaoshang</mark>且无法行动
+mark_emblem_lingyan:
+  name: 灵焰
+  description: 攻击技能10%使对手<mark>mark_shaoshang</mark>
+mark_huoqueling:
+  name: 火雀灵
+  description: 若造成暴击则使自己<mark>mark_shaoshang</mark>
+mark_lianji_xiayicigongji:
+  name: 连击
+  description: 下一次攻击技能连击+1

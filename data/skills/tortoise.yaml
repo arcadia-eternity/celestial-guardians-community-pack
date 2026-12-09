@@ -1,0 +1,166 @@
+- id: skill_zhuangjia
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_atk_1_stage
+- id: skill_jiancibeijia
+  element: Psychic
+  category: Physical
+  power: 70
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: grant-spiked-shell
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: grant-spiked-shell
+- id: skill_jianesiyao
+  element: Psychic
+  category: Physical
+  power: 75
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: power-40-with-spiked-shell
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: power-40-with-spiked-shell
+- id: skill_linweichanrao
+  element: Psychic
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: bleed-50-when-moving-second
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: bleed-50-when-moving-second
+- id: skill_yuanqihuidang
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  behaviors:
+    - useId: grant-rage-echo
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: grant-rage-echo
+- id: skill_yuanqichongzhuang
+  element: Psychic
+  category: Physical
+  power: 70
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: crit-per-remaining-rage
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: crit-per-remaining-rage
+- id: skill_yuanqizhuanhuan
+  element: Psychic
+  category: Special
+  power: 95
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: reduce-speed-and-heal-75
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: reduce-speed-and-heal-75
+- id: skill_xuandichongfeng
+  element: Psychic
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 100
+  sureHit: true
+- id: skill_quansuo
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_def_and_spd_1_stage
+- id: skill_xuanyunyingjia
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_clear_self_negative_stage
+    - effect_skill_add_mark_mianyiyichang
+- id: skill_qiankundanuoyi
+  element: Psychic
+  category: Climax
+  power: 165
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  effect:
+    - effect_skill_add_mark_opponent_hunmi_5_percent
+- id: skill_shaqichongzhuang
+  element: Psychic
+  category: Physical
+  power: 70
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: crit-per-missing-rage
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: crit-per-missing-rage
+- id: skill_xuanzhijinghua
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 25
+  accuracy: 95
+  effect:
+    - effect_skill_opponent_clear_stage
+- id: skill_quansuogunci
+  element: Psychic
+  category: Physical
+  power: 30
+  rage: 40
+  accuracy: 95
+  multihit: 2
+  behaviors:
+    - useId: hits-per-defense-boost
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: hits-per-defense-boost
+- id: skill_shunxuebeici
+  element: Psychic
+  category: Physical
+  power: 95
+  rage: 20
+  accuracy: 95
+  effect:
+    - effect_skill_heal_25_percent_damage_dealt

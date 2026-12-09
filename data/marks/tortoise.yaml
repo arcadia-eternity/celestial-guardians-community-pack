@@ -1,0 +1,61 @@
+- id: mark_ability_beici
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: drop-random-attack-after-large-hit
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: drop-random-attack-after-large-hit
+  tags:
+    - ability
+- id: mark_emblem_xuexi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: heal-30-after-small-hit
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: heal-30-after-small-hit
+  tags:
+    - emblem
+- id: mark_jiancibeijia
+  config:
+    persistent: true
+  behaviors:
+    - useId: reflect-quarter-if-attacker-first
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: reflect-quarter-if-attacker-first
+- id: mark_yuanqihuidang
+  config:
+    persistent: true
+  behaviors:
+    - useId: gain-half-next-damage-as-rage
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: gain-half-next-damage-as-rage
+- id: mark_sudujiangdi
+  config:
+    persistent: false
+    duration: 1
+    durationClock:
+      kind: globalRound
+  behaviors:
+    - useId: reduce-speed-75
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: reduce-speed-75

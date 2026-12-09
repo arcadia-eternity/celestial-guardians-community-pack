@@ -1,0 +1,47 @@
+formatVersion: 1
+groups:
+  - id: taige
+    species:
+      - pet_taige
+      - pet_taigeer
+      - pet_taigewuci
+  - id: safei
+    species:
+      - pet_safei
+      - pet_salong
+      - pet_safeilong
+  - id: hade
+    species:
+      - pet_hade
+      - pet_hadela
+      - pet_hadelasi
+  - id: aini
+    species:
+      - pet_aini
+      - pet_ainiya
+      - pet_ainiweiya
+relations:
+  - from: pet_taige
+    to: pet_taigeer
+    kind: evolution
+  - from: pet_taigeer
+    to: pet_taigewuci
+    kind: evolution
+  - from: pet_safei
+    to: pet_salong
+    kind: evolution
+  - from: pet_salong
+    to: pet_safeilong
+    kind: evolution
+  - from: pet_hade
+    to: pet_hadela
+    kind: evolution
+  - from: pet_hadela
+    to: pet_hadelasi
+    kind: evolution
+  - from: pet_aini
+    to: pet_ainiya
+    kind: evolution
+  - from: pet_ainiya
+    to: pet_ainiweiya
+    kind: evolution

@@ -1,0 +1,189 @@
+- id: skill_siken
+  element: Fighting
+  category: Physical
+  power: 60
+  rage: 5
+  accuracy: 100
+  effect:
+    - effect_skill_reduce_opponent_def_1_stage_5_percent
+- id: skill_zhanhou
+  element: Fighting
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_atk_1_stage
+- id: skill_baqi
+  element: Fighting
+  category: Special
+  power: 70
+  rage: 10
+  accuracy: 95
+  behaviors:
+    - useId: apply-fright-for-five-rounds
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: apply-fright-for-five-rounds
+- id: skill_fenlizhuiji
+  element: Normal
+  category: Physical
+  power: 75
+  rage: 15
+  accuracy: 95
+  effect:
+    - effect_skill_add_crit_rate_50_if_first
+- id: skill_bianxiangtuxi
+  element: Fighting
+  category: Physical
+  power: 80
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: bonus-thirteen-percent-target-hp-when-first
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: bonus-thirteen-percent-target-hp-when-first
+- id: skill_huxiao
+  element: Fighting
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_def_1_stage
+  behaviors:
+    - useId: increase-attack-against-fright
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: increase-attack-against-fright
+- id: skill_xunumanxi
+  element: Fighting
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: gain-thirty-rage-when-last
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: gain-thirty-rage-when-last
+- id: skill_yemanchandou
+  element: Normal
+  category: Physical
+  power: 95
+  rage: 25
+  accuracy: 95
+  behaviors:
+    - useId: add-thirty-five-percent-incoming-damage-when-last
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: add-thirty-five-percent-incoming-damage-when-last
+- id: skill_lizhaosilie
+  element: Fighting
+  category: Physical
+  power: 100
+  rage: 25
+  accuracy: 95
+  behaviors:
+    - useId: minimum-hundred-damage-against-fright
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: minimum-hundred-damage-against-fright
+- id: skill_fenlipoji
+  element: Normal
+  category: Physical
+  power: 100
+  rage: 25
+  accuracy: 95
+  behaviors:
+    - useId: ignore-defense-boosts-against-fright
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: ignore-defense-boosts-against-fright
+- id: skill_menghuyizhi
+  element: Fighting
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_add_mark_mianyiruohua
+- id: skill_batianhuxiaoji
+  element: Fighting
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+    - useId: ten-percent-bleed-fifty
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: ten-percent-bleed-fifty
+- id: skill_wangmingzhuiji
+  element: Fighting
+  category: Physical
+  power: 85
+  rage: 25
+  accuracy: 100
+  behaviors:
+    - useId: double-power-below-quarter-health
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: double-power-below-quarter-health
+- id: skill_baonupanju
+  element: Fighting
+  category: Special
+  power: 95
+  rage: 25
+  accuracy: 95
+  behaviors:
+    - useId: heal-seventeen-percent-above-seventy-rage
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: heal-seventeen-percent-above-seventy-rage
+- id: skill_shixueboji
+  element: Fighting
+  category: Physical
+  power: 100
+  rage: 25
+  accuracy: 95
+  effect:
+    - effect_skill_heal_25_percent_damage_dealt
+- id: skill_pinsiyibo
+  element: Fighting
+  category: Physical
+  power: 135
+  rage: 30
+  accuracy: 100
+  behaviors:
+    - useId: priority-above-one-hp-and-drop-to-one
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: priority-above-one-hp-and-drop-to-one

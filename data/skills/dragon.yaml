@@ -1,0 +1,183 @@
+- id: skill_panxuan_tegong
+  element: Flying
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_spa_1_stage
+- id: skill_konghejianxiao
+  element: Flying
+  category: Special
+  power: 65
+  rage: 10
+  accuracy: 95
+  behaviors:
+    - useId: apply-burden
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: apply-burden
+- id: skill_jieshituxi
+  element: Flying
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: power-plus-40-against-burden
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: power-plus-40-against-burden
+- id: skill_songyong
+  element: Flying
+  category: Physical
+  power: 80
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: apply-incitement
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: apply-incitement
+- id: skill_qianggonglianxi
+  element: Flying
+  category: Special
+  power: 50
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: extra-hits-per-target-boost
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: extra-hits-per-target-boost
+- id: skill_jufengshan
+  element: Flying
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: lower-target-accuracy-25-three-turns
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: lower-target-accuracy-25-three-turns
+- id: skill_jianyikongxi
+  element: Flying
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: power-per-weakening
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: power-per-weakening
+- id: skill_juedituxi
+  element: Flying
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 95
+  priority: 1
+- id: skill_wuzhuang
+  element: Flying
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_spa_1_stage
+    - effect_skill_raise_def_1_stage
+- id: skill_suodingzhuiji
+  element: Normal
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 100
+  behaviors:
+    - useId: guaranteed-hit-against-burden
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: guaranteed-hit-against-burden
+- id: skill_dakongyi
+  element: Flying
+  category: Climax
+  power: 165
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+    - useId: confuse-five-percent
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: confuse-five-percent
+- id: skill_qiangshituxi
+  element: Flying
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: critical-rate-against-burden
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: critical-rate-against-burden
+- id: skill_xunubaofa
+  element: Normal
+  category: Physical
+  power: 95
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: rage-per-weakening
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: rage-per-weakening
+- id: skill_dikongtuxi
+  element: Flying
+  category: Special
+  power: 90
+  rage: 25
+  accuracy: 95
+  behaviors:
+    - useId: priority-and-sure-hit-while-slowed
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: priority-and-sure-hit-while-slowed
+- id: skill_shanyitouxi
+  element: Flying
+  category: Special
+  power: 95
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: heal-owner-50
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: heal-owner-50

@@ -1,0 +1,52 @@
+- id: mark_ability_buqu
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: reduce-incoming-damage-while-weakened
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: reduce-incoming-damage-while-weakened
+  tags:
+    - ability
+- id: mark_emblem_juexi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: boost-damage-against-strengthened
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: boost-damage-against-strengthened
+  tags:
+    - emblem
+- id: mark_fudan
+  config:
+    duration: 5
+    persistent: false
+    durationClock:
+      kind: petAction
+      bind: owner
+  behaviors:
+    - useId: increase-non-climax-rage-cost
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: increase-non-climax-rage-cost
+- id: mark_songyong
+  config:
+    persistent: true
+  behaviors:
+    - useId: lower-attacks-on-next-critical
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: lower-attacks-on-next-critical

@@ -1,0 +1,213 @@
+- id: skill_chiyan
+  element: Fire
+  category: Physical
+  power: 45
+  rage: 0
+  accuracy: 95
+  effect:
+    - effect_skill_reduce_opponent_spd_1_stage_10_percent
+- id: skill_huoyin
+  element: Fire
+  category: Special
+  power: 60
+  rage: 5
+  accuracy: 100
+  effect:
+    - effect_skill_reduce_opponent_spa_1_stage_10_percent
+- id: skill_jingxiulieyan
+  element: Fire
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 100
+  behaviors:
+    - useId: burn-when-outdamaged
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: burn-when-outdamaged
+- id: skill_guixiumangzhong
+  element: Fire
+  category: Physical
+  power: 35
+  rage: 20
+  accuracy: 95
+  multihit:
+    - 2
+    - 5
+  behaviors:
+    - useId: heal-on-short-combo
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: heal-on-short-combo
+- id: skill_liuxiuhuohui
+  element: Fire
+  category: Physical
+  power: 35
+  rage: 20
+  accuracy: 95
+  multihit:
+    - 2
+    - 5
+  behaviors:
+    - useId: raise-special-attack-on-short-combo
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: raise-special-attack-on-short-combo
+- id: skill_xingxiujinjing
+  element: Fire
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+    - effect_skill_opponent_clear_stage
+- id: skill_zhangxiuzhiyan
+  element: Fire
+  category: Special
+  power: 35
+  rage: 20
+  accuracy: 95
+  multihit:
+    - 2
+    - 5
+  behaviors:
+    - useId: lower-speed-on-short-combo-hit
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: lower-speed-on-short-combo-hit
+- id: skill_yixiuchiyu
+  element: Fire
+  category: Special
+  power: 35
+  rage: 20
+  accuracy: 95
+  multihit:
+    - 2
+    - 5
+  behaviors:
+    - useId: lower-attack-on-short-combo-hit
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: lower-attack-on-short-combo-hit
+- id: skill_zhenxiucaiwei
+  element: Fire
+  category: Special
+  power: 35
+  rage: 20
+  accuracy: 95
+  multihit:
+    - 2
+    - 5
+  behaviors:
+    - useId: raise-speed-on-short-combo
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: raise-speed-on-short-combo
+- id: skill_huoqueling
+  element: Fire
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  behaviors:
+    - useId: grant-fire-sparrow-spirit
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: grant-fire-sparrow-spirit
+- id: skill_huolingnufang
+  element: Fire
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: add-owner-rage-as-fixed-damage
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: add-owner-rage-as-fixed-damage
+- id: skill_ranshaolinghun
+  element: Fire
+  category: Physical
+  power: 60
+  rage: 20
+  accuracy: 100
+  priority: 1
+- id: skill_liuyushenghuoyan
+  element: Fire
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+    - useId: grant-extra-strike-ten-percent
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: grant-extra-strike-ten-percent
+- id: skill_shenghuoling
+  element: Fire
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_heal_self_quarter
+- id: skill_yanleiyu
+  element: Fire
+  category: Physical
+  power: 35
+  rage: 20
+  accuracy: 95
+  multihit:
+    - 2
+    - 5
+  behaviors:
+    - useId: gain-rage-on-short-combo
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: gain-rage-on-short-combo
+- id: skill_lieyanjuexing
+  element: Fire
+  category: Status
+  power: 0
+  rage: 25
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_spa_1_stage
+    - effect_skill_raise_def_1_stage
+- id: skill_shengmingfenhua
+  element: Fire
+  category: Special
+  power: 5
+  rage: 25
+  accuracy: 100
+  priority: 2
+  behaviors:
+    - useId: convert-hp-to-power-below-half
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: convert-hp-to-power-below-half

@@ -1,0 +1,48 @@
+- id: mark_ability_shenghuo
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: burn-and-lock-skills-on-defeat
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: burn-and-lock-skills-on-defeat
+  tags:
+    - ability
+- id: mark_emblem_lingyan
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: burn-ten-percent-on-attack-hit
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: burn-ten-percent-on-attack-hit
+  tags:
+    - emblem
+- id: mark_huoqueling
+  config:
+    persistent: true
+  behaviors:
+    - useId: burn-owner-on-critical
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: burn-owner-on-critical
+- id: mark_lianji_xiayicigongji
+  config:
+    persistent: true
+  behaviors:
+    - useId: add-hit-to-next-attack
+      definitionId:
+        $ref:
+          projectId: celestial-guardians-community
+          kind: behavior
+          id: add-hit-to-next-attack

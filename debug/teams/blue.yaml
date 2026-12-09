@@ -1,0 +1,54 @@
+schemaVersion: 1
+id: blue
+name: 白虎与玄武
+team:
+  - name: 泰格伍茨
+    species: celestial-guardians-community:pet_taigewuci
+    level: 100
+    nature: Hardy
+    skills:
+      - celestial-guardians-community:skill_baqi
+      - celestial-guardians-community:skill_huxiao
+      - celestial-guardians-community:skill_fenlipoji
+      - celestial-guardians-community:skill_batianhuxiaoji
+    evs:
+      hp: 0
+      atk: 0
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 0
+    ivs:
+      hp: 31
+      atk: 31
+      def: 31
+      spa: 31
+      spd: 31
+      spe: 31
+    ability: celestial-guardians-community:mark_ability_badao
+    emblem: celestial-guardians-community:mark_emblem_boming
+  - name: 哈德拉斯
+    species: celestial-guardians-community:pet_hadelasi
+    level: 100
+    nature: Hardy
+    skills:
+      - celestial-guardians-community:skill_linweichanrao
+      - celestial-guardians-community:skill_yuanqizhuanhuan
+      - celestial-guardians-community:skill_quansuogunci
+      - celestial-guardians-community:skill_qiankundanuoyi
+    evs:
+      hp: 0
+      atk: 0
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 0
+    ivs:
+      hp: 31
+      atk: 31
+      def: 31
+      spa: 31
+      spd: 31
+      spe: 31
+    ability: celestial-guardians-community:mark_ability_beici
+    emblem: celestial-guardians-community:mark_emblem_xuexi
