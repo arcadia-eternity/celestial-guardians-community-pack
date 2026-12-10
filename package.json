@@ -23,6 +23,13 @@
     "fflate": "0.8.3",
     "typescript": "6.0.3"
   },
+  "arcadiaDisplayName": {
+    "defaultLocale": "zh-CN",
+    "names": {
+      "zh-CN": "天宫四宿",
+      "en": "Celestial Guardians"
+    }
+  },
   "arcadia": {
     "formatVersion": 1,
     "projectId": "celestial-guardians-community",
