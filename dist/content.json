@@ -1,0 +1,3349 @@
+{
+  "data": {
+    "species": [
+      {
+        "id": "pet_aini",
+        "num": 535,
+        "element": "Fire",
+        "baseStats": {
+          "hp": 82,
+          "atk": 115,
+          "def": 110,
+          "spa": 126,
+          "spd": 110,
+          "spe": 112
+        },
+        "heightRange": [
+          20,
+          25
+        ],
+        "weightRange": [
+          13,
+          18
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_shenghuo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_lingyan"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_chiyan"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_huoyin"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jingxiulieyan"
+              }
+            },
+            "level": 9,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_guixiumangzhong"
+              }
+            },
+            "level": 13,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_liuxiuhuohui"
+              }
+            },
+            "level": 18,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_ainiweiya",
+        "num": 537,
+        "element": "Fire",
+        "baseStats": {
+          "hp": 182,
+          "atk": 165,
+          "def": 160,
+          "spa": 186,
+          "spd": 160,
+          "spe": 162
+        },
+        "heightRange": [
+          74,
+          79
+        ],
+        "weightRange": [
+          95,
+          100
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_shenghuo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_lingyan"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_chiyan"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_huoyin"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jingxiulieyan"
+              }
+            },
+            "level": 9,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_guixiumangzhong"
+              }
+            },
+            "level": 13,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_liuxiuhuohui"
+              }
+            },
+            "level": 18,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_xingxiujinjing"
+              }
+            },
+            "level": 23,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhangxiuzhiyan"
+              }
+            },
+            "level": 28,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yixiuchiyu"
+              }
+            },
+            "level": 33,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhenxiucaiwei"
+              }
+            },
+            "level": 38,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_huoqueling"
+              }
+            },
+            "level": 43,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_huolingnufang"
+              }
+            },
+            "level": 48,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_ranshaolinghun"
+              }
+            },
+            "level": 53,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_liuyushenghuoyan"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_shenghuoling"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yanleiyu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_lieyanjuexing"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_shengmingfenhua"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_ainiya",
+        "num": 536,
+        "element": "Fire",
+        "baseStats": {
+          "hp": 122,
+          "atk": 140,
+          "def": 135,
+          "spa": 156,
+          "spd": 135,
+          "spe": 137
+        },
+        "heightRange": [
+          32,
+          37
+        ],
+        "weightRange": [
+          56,
+          61
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_shenghuo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_lingyan"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_chiyan"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_huoyin"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jingxiulieyan"
+              }
+            },
+            "level": 9,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_guixiumangzhong"
+              }
+            },
+            "level": 13,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_liuxiuhuohui"
+              }
+            },
+            "level": 18,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_xingxiujinjing"
+              }
+            },
+            "level": 23,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhangxiuzhiyan"
+              }
+            },
+            "level": 28,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yixiuchiyu"
+              }
+            },
+            "level": 33,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhenxiucaiwei"
+              }
+            },
+            "level": 38,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_hade",
+        "num": 416,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 84,
+          "atk": 120,
+          "def": 120,
+          "spa": 117,
+          "spd": 119,
+          "spe": 95
+        },
+        "heightRange": [
+          20,
+          25
+        ],
+        "weightRange": [
+          13,
+          18
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_beici"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_xuexi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_chongzhuang"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_zhongji"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhuangjia"
+              }
+            },
+            "level": 9,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jiancibeijia"
+              }
+            },
+            "level": 13,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_hadela",
+        "num": 417,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 124,
+          "atk": 150,
+          "def": 145,
+          "spa": 142,
+          "spd": 144,
+          "spe": 120
+        },
+        "heightRange": [
+          32,
+          37
+        ],
+        "weightRange": [
+          56,
+          61
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_beici"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_xuexi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_chongzhuang"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_zhongji"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhuangjia"
+              }
+            },
+            "level": 9,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jiancibeijia"
+              }
+            },
+            "level": 13,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jianesiyao"
+              }
+            },
+            "level": 18,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_linweichanrao"
+              }
+            },
+            "level": 23,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yuanqihuidang"
+              }
+            },
+            "level": 28,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yuanqichongzhuang"
+              }
+            },
+            "level": 33,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_hadelasi",
+        "num": 418,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 184,
+          "atk": 180,
+          "def": 170,
+          "spa": 167,
+          "spd": 169,
+          "spe": 145
+        },
+        "heightRange": [
+          74,
+          79
+        ],
+        "weightRange": [
+          95,
+          100
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_beici"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_xuexi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_chongzhuang"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_zhongji"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhuangjia"
+              }
+            },
+            "level": 9,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jiancibeijia"
+              }
+            },
+            "level": 13,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jianesiyao"
+              }
+            },
+            "level": 18,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_linweichanrao"
+              }
+            },
+            "level": 23,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yuanqihuidang"
+              }
+            },
+            "level": 28,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yuanqichongzhuang"
+              }
+            },
+            "level": 33,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yuanqizhuanhuan"
+              }
+            },
+            "level": 38,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_xuandichongfeng"
+              }
+            },
+            "level": 43,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_quansuo"
+              }
+            },
+            "level": 48,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_xuanyunyingjia"
+              }
+            },
+            "level": 53,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_qiankundanuoyi"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_shaqichongzhuang"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_xuanzhijinghua"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_quansuogunci"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_shunxuebeici"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_safei",
+        "num": 379,
+        "element": "Flying",
+        "baseStats": {
+          "hp": 80,
+          "atk": 114,
+          "def": 110,
+          "spa": 120,
+          "spd": 112,
+          "spe": 109
+        },
+        "heightRange": [
+          17,
+          23
+        ],
+        "weightRange": [
+          6,
+          11
+        ],
+        "genderRatio": [
+          5,
+          5
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_buqu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_juexi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_mengji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_fuchong"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_panxuan_tegong"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_konghejianxiao"
+              }
+            },
+            "level": 14,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jieshituxi"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_safeilong",
+        "num": 381,
+        "element": "Flying",
+        "baseStats": {
+          "hp": 180,
+          "atk": 164,
+          "def": 170,
+          "spa": 180,
+          "spd": 162,
+          "spe": 159
+        },
+        "heightRange": [
+          96,
+          101
+        ],
+        "weightRange": [
+          94,
+          99
+        ],
+        "genderRatio": [
+          5,
+          5
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_buqu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_juexi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_mengji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_fuchong"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_panxuan_tegong"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_konghejianxiao"
+              }
+            },
+            "level": 14,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jieshituxi"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_songyong"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_qianggonglianxi"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jufengshan"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jianyikongxi"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_juedituxi"
+              }
+            },
+            "level": 46,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_wuzhuang"
+              }
+            },
+            "level": 51,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_suodingzhuiji"
+              }
+            },
+            "level": 56,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_dakongyi"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_qiangshituxi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_xunubaofa"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_dikongtuxi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_shanyitouxi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_salong",
+        "num": 380,
+        "element": "Flying",
+        "baseStats": {
+          "hp": 120,
+          "atk": 139,
+          "def": 140,
+          "spa": 150,
+          "spd": 137,
+          "spe": 134
+        },
+        "heightRange": [
+          50,
+          55
+        ],
+        "weightRange": [
+          41,
+          46
+        ],
+        "genderRatio": [
+          5,
+          5
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_buqu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_juexi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_mengji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_fuchong"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_panxuan_tegong"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_konghejianxiao"
+              }
+            },
+            "level": 14,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jieshituxi"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_songyong"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_qianggonglianxi"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jufengshan"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_jianyikongxi"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_taige",
+        "num": 361,
+        "element": "Fighting",
+        "baseStats": {
+          "hp": 80,
+          "atk": 123,
+          "def": 114,
+          "spa": 115,
+          "spd": 111,
+          "spe": 110
+        },
+        "heightRange": [
+          16,
+          21
+        ],
+        "weightRange": [
+          5,
+          10
+        ],
+        "genderRatio": [
+          3,
+          7
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_badao"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_boming"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_chongfeng"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_siken"
+              }
+            },
+            "level": 4,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhanhou"
+              }
+            },
+            "level": 8,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_baqi"
+              }
+            },
+            "level": 12,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_fenlizhuiji"
+              }
+            },
+            "level": 17,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_taigeer",
+        "num": 362,
+        "element": "Fighting",
+        "baseStats": {
+          "hp": 120,
+          "atk": 153,
+          "def": 139,
+          "spa": 140,
+          "spd": 136,
+          "spe": 135
+        },
+        "heightRange": [
+          48,
+          53
+        ],
+        "weightRange": [
+          36,
+          41
+        ],
+        "genderRatio": [
+          3,
+          7
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_badao"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_boming"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_chongfeng"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_siken"
+              }
+            },
+            "level": 4,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhanhou"
+              }
+            },
+            "level": 8,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_baqi"
+              }
+            },
+            "level": 12,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_fenlizhuiji"
+              }
+            },
+            "level": 17,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_bianxiangtuxi"
+              }
+            },
+            "level": 22,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_huxiao"
+              }
+            },
+            "level": 27,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_xunumanxi"
+              }
+            },
+            "level": 32,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yemanchandou"
+              }
+            },
+            "level": 37,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_taigewuci",
+        "num": 363,
+        "element": "Fighting",
+        "baseStats": {
+          "hp": 180,
+          "atk": 183,
+          "def": 164,
+          "spa": 165,
+          "spd": 161,
+          "spe": 160
+        },
+        "heightRange": [
+          90,
+          95
+        ],
+        "weightRange": [
+          93,
+          98
+        ],
+        "genderRatio": [
+          3,
+          7
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_ability_badao"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "celestial-guardians-community",
+              "kind": "mark",
+              "id": "mark_emblem_boming"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_chongfeng"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_siken"
+              }
+            },
+            "level": 4,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_zhanhou"
+              }
+            },
+            "level": 8,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_baqi"
+              }
+            },
+            "level": 12,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_fenlizhuiji"
+              }
+            },
+            "level": 17,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_bianxiangtuxi"
+              }
+            },
+            "level": 22,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_huxiao"
+              }
+            },
+            "level": 27,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_xunumanxi"
+              }
+            },
+            "level": 32,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_yemanchandou"
+              }
+            },
+            "level": 37,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_lizhaosilie"
+              }
+            },
+            "level": 42,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_fenlipoji"
+              }
+            },
+            "level": 47,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_menghuyizhi"
+              }
+            },
+            "level": 52,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_batianhuxiaoji"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_wangmingzhuiji"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_baonupanju"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_shixueboji"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "skill",
+                "id": "skill_pinsiyibo"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "id": "skill_baonupanju",
+        "element": "Fighting",
+        "category": "Special",
+        "power": 95,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "heal-seventeen-percent-above-seventy-rage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "heal-seventeen-percent-above-seventy-rage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_baqi",
+        "element": "Fighting",
+        "category": "Special",
+        "power": 70,
+        "rage": 10,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "apply-fright-for-five-rounds",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "apply-fright-for-five-rounds"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_batianhuxiaoji",
+        "element": "Fighting",
+        "category": "Climax",
+        "power": 170,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "ten-percent-bleed-fifty",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "ten-percent-bleed-fifty"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_bianxiangtuxi",
+        "element": "Fighting",
+        "category": "Physical",
+        "power": 80,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "bonus-thirteen-percent-target-hp-when-first",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "bonus-thirteen-percent-target-hp-when-first"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_chiyan",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 45,
+        "rage": 0,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_reduce_opponent_spd_1_stage_10_percent"
+        ]
+      },
+      {
+        "id": "skill_dakongyi",
+        "element": "Flying",
+        "category": "Climax",
+        "power": 165,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "confuse-five-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "confuse-five-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_dikongtuxi",
+        "element": "Flying",
+        "category": "Special",
+        "power": 90,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "priority-and-sure-hit-while-slowed",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "priority-and-sure-hit-while-slowed"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_fenlipoji",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 100,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "ignore-defense-boosts-against-fright",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "ignore-defense-boosts-against-fright"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_fenlizhuiji",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_add_crit_rate_50_if_first"
+        ]
+      },
+      {
+        "id": "skill_guixiumangzhong",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 35,
+        "rage": 20,
+        "accuracy": 95,
+        "multihit": [
+          2,
+          5
+        ],
+        "behaviors": [
+          {
+            "useId": "heal-on-short-combo",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "heal-on-short-combo"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_huolingnufang",
+        "element": "Fire",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "add-owner-rage-as-fixed-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "add-owner-rage-as-fixed-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_huoqueling",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "grant-fire-sparrow-spirit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "grant-fire-sparrow-spirit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_huoyin",
+        "element": "Fire",
+        "category": "Special",
+        "power": 60,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spa_1_stage_10_percent"
+        ]
+      },
+      {
+        "id": "skill_huxiao",
+        "element": "Fighting",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_def_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "increase-attack-against-fright",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "increase-attack-against-fright"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jiancibeijia",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 70,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "grant-spiked-shell",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "grant-spiked-shell"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jianesiyao",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 75,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "power-40-with-spiked-shell",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "power-40-with-spiked-shell"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jianyikongxi",
+        "element": "Flying",
+        "category": "Special",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "power-per-weakening",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "power-per-weakening"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jieshituxi",
+        "element": "Flying",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "power-plus-40-against-burden",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "power-plus-40-against-burden"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jingxiulieyan",
+        "element": "Fire",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "burn-when-outdamaged",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "burn-when-outdamaged"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_juedituxi",
+        "element": "Flying",
+        "category": "Special",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 95,
+        "priority": 1
+      },
+      {
+        "id": "skill_jufengshan",
+        "element": "Flying",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "lower-target-accuracy-25-three-turns",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "lower-target-accuracy-25-three-turns"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_konghejianxiao",
+        "element": "Flying",
+        "category": "Special",
+        "power": 65,
+        "rage": 10,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "apply-burden",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "apply-burden"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_lieyanjuexing",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 25,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spa_1_stage",
+          "effect_skill_raise_def_1_stage"
+        ]
+      },
+      {
+        "id": "skill_linweichanrao",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "bleed-50-when-moving-second",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "bleed-50-when-moving-second"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_liuxiuhuohui",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 35,
+        "rage": 20,
+        "accuracy": 95,
+        "multihit": [
+          2,
+          5
+        ],
+        "behaviors": [
+          {
+            "useId": "raise-special-attack-on-short-combo",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "raise-special-attack-on-short-combo"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_liuyushenghuoyan",
+        "element": "Fire",
+        "category": "Climax",
+        "power": 170,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "grant-extra-strike-ten-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "grant-extra-strike-ten-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_lizhaosilie",
+        "element": "Fighting",
+        "category": "Physical",
+        "power": 100,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "minimum-hundred-damage-against-fright",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "minimum-hundred-damage-against-fright"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_menghuyizhi",
+        "element": "Fighting",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_add_mark_mianyiruohua"
+        ]
+      },
+      {
+        "id": "skill_panxuan_tegong",
+        "element": "Flying",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spa_1_stage"
+        ]
+      },
+      {
+        "id": "skill_pinsiyibo",
+        "element": "Fighting",
+        "category": "Physical",
+        "power": 135,
+        "rage": 30,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "priority-above-one-hp-and-drop-to-one",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "priority-above-one-hp-and-drop-to-one"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_qianggonglianxi",
+        "element": "Flying",
+        "category": "Special",
+        "power": 50,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "extra-hits-per-target-boost",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "extra-hits-per-target-boost"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_qiangshituxi",
+        "element": "Flying",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "critical-rate-against-burden",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "critical-rate-against-burden"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_qiankundanuoyi",
+        "element": "Psychic",
+        "category": "Climax",
+        "power": 165,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "effect": [
+          "effect_skill_add_mark_opponent_hunmi_5_percent"
+        ]
+      },
+      {
+        "id": "skill_quansuo",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_def_and_spd_1_stage"
+        ]
+      },
+      {
+        "id": "skill_quansuogunci",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 30,
+        "rage": 40,
+        "accuracy": 95,
+        "multihit": 2,
+        "behaviors": [
+          {
+            "useId": "hits-per-defense-boost",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "hits-per-defense-boost"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_ranshaolinghun",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 60,
+        "rage": 20,
+        "accuracy": 100,
+        "priority": 1
+      },
+      {
+        "id": "skill_shanyitouxi",
+        "element": "Flying",
+        "category": "Special",
+        "power": 95,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "heal-owner-50",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "heal-owner-50"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shaqichongzhuang",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 70,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "crit-per-missing-rage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "crit-per-missing-rage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenghuoling",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_heal_self_quarter"
+        ]
+      },
+      {
+        "id": "skill_shengmingfenhua",
+        "element": "Fire",
+        "category": "Special",
+        "power": 5,
+        "rage": 25,
+        "accuracy": 100,
+        "priority": 2,
+        "behaviors": [
+          {
+            "useId": "convert-hp-to-power-below-half",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "convert-hp-to-power-below-half"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shixueboji",
+        "element": "Fighting",
+        "category": "Physical",
+        "power": 100,
+        "rage": 25,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_heal_25_percent_damage_dealt"
+        ]
+      },
+      {
+        "id": "skill_shunxuebeici",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 95,
+        "rage": 20,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_heal_25_percent_damage_dealt"
+        ]
+      },
+      {
+        "id": "skill_siken",
+        "element": "Fighting",
+        "category": "Physical",
+        "power": 60,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_songyong",
+        "element": "Flying",
+        "category": "Physical",
+        "power": 80,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "apply-incitement",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "apply-incitement"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_suodingzhuiji",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 100,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "guaranteed-hit-against-burden",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "guaranteed-hit-against-burden"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_wangmingzhuiji",
+        "element": "Fighting",
+        "category": "Physical",
+        "power": 85,
+        "rage": 25,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "double-power-below-quarter-health",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "double-power-below-quarter-health"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_wuzhuang",
+        "element": "Flying",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spa_1_stage",
+          "effect_skill_raise_def_1_stage"
+        ]
+      },
+      {
+        "id": "skill_xingxiujinjing",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_opponent_clear_stage"
+        ]
+      },
+      {
+        "id": "skill_xuandichongfeng",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 100,
+        "rage": 20,
+        "accuracy": 100,
+        "sureHit": true
+      },
+      {
+        "id": "skill_xuanyunyingjia",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_clear_self_negative_stage",
+          "effect_skill_add_mark_mianyiyichang"
+        ]
+      },
+      {
+        "id": "skill_xuanzhijinghua",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 25,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_opponent_clear_stage"
+        ]
+      },
+      {
+        "id": "skill_xunubaofa",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 95,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "rage-per-weakening",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "rage-per-weakening"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xunumanxi",
+        "element": "Fighting",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-thirty-rage-when-last",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "gain-thirty-rage-when-last"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yanleiyu",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 35,
+        "rage": 20,
+        "accuracy": 95,
+        "multihit": [
+          2,
+          5
+        ],
+        "behaviors": [
+          {
+            "useId": "gain-rage-on-short-combo",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "gain-rage-on-short-combo"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yemanchandou",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 95,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "add-thirty-five-percent-incoming-damage-when-last",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "add-thirty-five-percent-incoming-damage-when-last"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yixiuchiyu",
+        "element": "Fire",
+        "category": "Special",
+        "power": 35,
+        "rage": 20,
+        "accuracy": 95,
+        "multihit": [
+          2,
+          5
+        ],
+        "behaviors": [
+          {
+            "useId": "lower-attack-on-short-combo-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "lower-attack-on-short-combo-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yuanqichongzhuang",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 70,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "crit-per-remaining-rage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "crit-per-remaining-rage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yuanqihuidang",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "behaviors": [
+          {
+            "useId": "grant-rage-echo",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "grant-rage-echo"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yuanqizhuanhuan",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 95,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "reduce-speed-and-heal-75",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "reduce-speed-and-heal-75"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_zhangxiuzhiyan",
+        "element": "Fire",
+        "category": "Special",
+        "power": 35,
+        "rage": 20,
+        "accuracy": 95,
+        "multihit": [
+          2,
+          5
+        ],
+        "behaviors": [
+          {
+            "useId": "lower-speed-on-short-combo-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "lower-speed-on-short-combo-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_zhanhou",
+        "element": "Fighting",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ]
+      },
+      {
+        "id": "skill_zhenxiucaiwei",
+        "element": "Fire",
+        "category": "Special",
+        "power": 35,
+        "rage": 20,
+        "accuracy": 95,
+        "multihit": [
+          2,
+          5
+        ],
+        "behaviors": [
+          {
+            "useId": "raise-speed-on-short-combo",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "raise-speed-on-short-combo"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_zhuangjia",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ]
+      }
+    ],
+    "marks": [
+      {
+        "id": "mark_ability_badao",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "priority-and-sure-hit-on-entry-round",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "priority-and-sure-hit-on-entry-round"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_ability_beici",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "drop-random-attack-after-large-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "drop-random-attack-after-large-hit"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "ability"
+        ]
+      },
+      {
+        "id": "mark_ability_buqu",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "reduce-incoming-damage-while-weakened",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "reduce-incoming-damage-while-weakened"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "ability"
+        ]
+      },
+      {
+        "id": "mark_ability_shenghuo",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "burn-and-lock-skills-on-defeat",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "burn-and-lock-skills-on-defeat"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "ability"
+        ]
+      },
+      {
+        "id": "mark_danchanxinjing",
+        "config": {
+          "persistent": false,
+          "duration": 5,
+          "durationClock": {
+            "kind": "globalRound"
+          },
+          "stackable": true,
+          "maxStacks": 1,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "force-incoming-attacks-to-hit-and-prevent-crits",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "force-incoming-attacks-to-hit-and-prevent-crits"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_boming",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "gain-thirty-rage-at-one-hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "gain-thirty-rage-at-one-hp"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_juexi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "boost-damage-against-strengthened",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "boost-damage-against-strengthened"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "emblem"
+        ]
+      },
+      {
+        "id": "mark_emblem_lingyan",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "burn-ten-percent-on-attack-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "burn-ten-percent-on-attack-hit"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "emblem"
+        ]
+      },
+      {
+        "id": "mark_emblem_xuexi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "heal-30-after-small-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "heal-30-after-small-hit"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "emblem"
+        ]
+      },
+      {
+        "id": "mark_fudan",
+        "config": {
+          "duration": 5,
+          "persistent": false,
+          "durationClock": {
+            "kind": "petAction",
+            "bind": "owner"
+          }
+        },
+        "behaviors": [
+          {
+            "useId": "increase-non-climax-rage-cost",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "increase-non-climax-rage-cost"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_huoqueling",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "burn-owner-on-critical",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "burn-owner-on-critical"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_jiancibeijia",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "reflect-quarter-if-attacker-first",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "reflect-quarter-if-attacker-first"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_lianji_xiayicigongji",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "add-hit-to-next-attack",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "add-hit-to-next-attack"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_songyong",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "lower-attacks-on-next-critical",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "lower-attacks-on-next-critical"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_sudujiangdi",
+        "config": {
+          "persistent": false,
+          "duration": 1,
+          "durationClock": {
+            "kind": "globalRound"
+          }
+        },
+        "behaviors": [
+          {
+            "useId": "reduce-speed-75",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "reduce-speed-75"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_yuanqihuidang",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "gain-half-next-damage-as-rage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "celestial-guardians-community",
+                "kind": "behavior",
+                "id": "gain-half-next-damage-as-rage"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "behaviors": []
+  }
+}
