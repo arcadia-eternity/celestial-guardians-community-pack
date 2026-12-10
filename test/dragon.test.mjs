@@ -129,10 +129,15 @@ test('低空突袭 gains priority and guaranteed accuracy when its user has a sp
   const { a, b, round } = await dragons(t, ['dikongtuxi'], ['skill_chanrao'], {
     species: 'pet_teluyi', ability: 'mark_ability_senlin', emblem: 'mark_emblem_zhufu',
   })
+  a.currentRage = a.maxRage
+  b.currentRage = b.maxRage
   const [normal] = await round('dikongtuxi')
   assert.ok(!normal.hitOverrides.some(o => o.willHit))
+  b.currentRage = b.maxRage
   await round(undefined, 'skill_chanrao')
   assert.ok(liveMark(a.activePet, 'stat_stage_spe_down'))
+  a.currentRage = a.maxRage
+  b.currentRage = b.maxRage
   b.activePet.currentHp = b.activePet.stat.maxHp
   const [priority] = await round('dikongtuxi', 'skill_chanrao')
   assert.equal(priority.pet, a.activePet)

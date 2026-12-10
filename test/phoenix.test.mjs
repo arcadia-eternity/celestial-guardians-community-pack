@@ -17,7 +17,7 @@ async function scenario(t, skills) {
     ability: mark('ability_shenghuo'), emblem: mark('emblem_lingyan'),
   })
   Object.assign(players[1].team[0], {
-    species: prefix + 'pet_hadelasi', name: '哈德拉斯', skills: ['skill_chongzhuang', 'skill_qili'],
+    species: prefix + 'pet_hadelasi', name: '哈德拉斯', skills: ['skill_chongzhuang', move('quansuo')],
     ability: mark('ability_beici'), emblem: mark('emblem_xuexi'),
   })
   const battle = await project.createBattle('phoenix', { players, runtimeIds: true })
@@ -169,8 +169,8 @@ test('圣火在战败时施加烧伤且只封锁对手一回合', async t => {
   await round(undefined, 'skill_chongzhuang')
   assert.notEqual(a.activePet.id, previous)
   assert.ok(has(b.activePet, 'mark_shaoshang'))
-  const blocked = await round(undefined, 'skill_qili')
+  const blocked = await round(undefined, move('quansuo'))
   assert.ok(data(blocked, 'SKILL_USE_FAIL').some(e => e.reason === 'disabled'))
-  const normal = await round(undefined, 'skill_qili')
+  const normal = await round(undefined, move('quansuo'))
   assert.ok(data(normal, 'SKILL_USE').some(e => e.user === b.activePet.id))
 })

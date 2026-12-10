@@ -28,6 +28,7 @@
           id: gain-thirty-rage-at-one-hp
 - id: mark_danchanxinjing
   config:
+    persistent: false
     duration: 5
     durationClock: { kind: globalRound }
     stackable: true

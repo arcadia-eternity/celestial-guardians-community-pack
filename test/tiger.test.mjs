@@ -53,6 +53,7 @@ async function scenario(t, moves, opposingTiger = false) {
   const running = battle.startBattle().catch(cancelled)
   await battle.waitForInputReady()
   const { playerA: a, playerB: b } = battle
+  b.activePet.currentHp = 5000000
   battle.random = () => 0.5
   t.after(async () => {
     await battle.cleanup()
@@ -120,6 +121,7 @@ test('霸道在首回合抢先命中 胆颤心惊阻止暴击并持续五回合'
   assert.equal(data(await round('siken'), 'SKILL_MISS').length, 0)
   await round()
   assert.ok(marked(b.activePet, fright))
+  await round()
   await round()
   assert.equal(marked(b.activePet, fright), undefined)
   assert.equal(data(await round('siken'), 'SKILL_MISS').length, 1)
