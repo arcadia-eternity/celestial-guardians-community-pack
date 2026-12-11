@@ -1,6 +1,6 @@
 {
   "name": "@arcadia-eternity/celestial-guardians-community",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "天宫四宿社区复刻包",
   "license": "MIT",
   "type": "module",
@@ -16,6 +16,13 @@
     "sdkApi": 6,
     "presentation": "dist/presentation.json",
     "effectArtifact": "dist/arcadia-effects.json"
+  },
+  "arcadiaDisplayName": {
+    "defaultLocale": "zh-CN",
+    "names": {
+      "zh-CN": "天宫四宿",
+      "en": "Celestial Guardians"
+    }
   },
   "dependencies": {
     "@arcadia-eternity/data-pack-base": "^6.2.0"
