@@ -1,0 +1,72 @@
+- id: preset_safeilong_hp_spa_wuzhuang_jianyikongxi_qianggonglianxi_juedituxi
+  format: arcadia.pet-preset
+  version: 1
+  name: 耐久特攻
+  species: celestial-guardians-community:pet_safeilong
+  role: safeilong_hp_spa_wuzhuang_jianyikongxi_qianggonglianxi_juedituxi
+  fields:
+    nature: Modest
+    evs:
+      hp: 252
+      atk: 0
+      def: 0
+      spa: 252
+      spd: 4
+      spe: 0
+    skills:
+      - celestial-guardians-community:skill_wuzhuang
+      - celestial-guardians-community:skill_jianyikongxi
+      - celestial-guardians-community:skill_qianggonglianxi
+      - celestial-guardians-community:skill_juedituxi
+      - celestial-guardians-community:skill_dakongyi
+    ability: celestial-guardians-community:mark_ability_buqu
+    emblem: null
+    inheritedSkill: null
+- id: preset_taigewuci_atk_spe_zhanhou_pinsiyibo_bianxiangtuxi_menghuyizhi
+  format: arcadia.pet-preset
+  version: 1
+  name: 物攻高速
+  species: celestial-guardians-community:pet_taigewuci
+  role: taigewuci_atk_spe_zhanhou_pinsiyibo_bianxiangtuxi_menghuyizhi
+  fields:
+    nature: Adamant
+    evs:
+      hp: 8
+      atk: 252
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 248
+    skills:
+      - celestial-guardians-community:skill_zhanhou
+      - celestial-guardians-community:skill_pinsiyibo
+      - celestial-guardians-community:skill_bianxiangtuxi
+      - celestial-guardians-community:skill_menghuyizhi
+      - celestial-guardians-community:skill_batianhuxiaoji
+    ability: celestial-guardians-community:mark_ability_badao
+    emblem: null
+    inheritedSkill: null
+- id: preset_hadelasi_hp_atk_zhuangjia_xuanzhijinghua_jiancibeijia_yuanqichongzhuang
+  format: arcadia.pet-preset
+  version: 1
+  name: 耐久物攻
+  species: celestial-guardians-community:pet_hadelasi
+  role: hadelasi_hp_atk_zhuangjia_xuanzhijinghua_jiancibeijia_yuanqichongzhuang
+  fields:
+    nature: Adamant
+    evs:
+      hp: 252
+      atk: 252
+      def: 0
+      spa: 0
+      spd: 4
+      spe: 0
+    skills:
+      - celestial-guardians-community:skill_zhuangjia
+      - celestial-guardians-community:skill_xuanzhijinghua
+      - celestial-guardians-community:skill_jiancibeijia
+      - celestial-guardians-community:skill_yuanqichongzhuang
+      - celestial-guardians-community:skill_qiankundanuoyi
+    ability: celestial-guardians-community:mark_ability_beici
+    emblem: celestial-guardians-community:mark_emblem_xuexi
+    inheritedSkill: null
