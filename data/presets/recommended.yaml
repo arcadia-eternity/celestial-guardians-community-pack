@@ -20,7 +20,7 @@
       - celestial-guardians-community:skill_juedituxi
       - celestial-guardians-community:skill_dakongyi
     ability: celestial-guardians-community:mark_ability_buqu
-    emblem: null
+    emblem: celestial-guardians-community:mark_emblem_juexi
     inheritedSkill: null
 - id: preset_taigewuci_atk_spe_zhanhou_pinsiyibo_bianxiangtuxi_menghuyizhi
   format: arcadia.pet-preset
@@ -44,7 +44,7 @@
       - celestial-guardians-community:skill_menghuyizhi
       - celestial-guardians-community:skill_batianhuxiaoji
     ability: celestial-guardians-community:mark_ability_badao
-    emblem: null
+    emblem: celestial-guardians-community:mark_emblem_boming
     inheritedSkill: null
 - id: preset_hadelasi_hp_atk_zhuangjia_xuanzhijinghua_jiancibeijia_yuanqichongzhuang
   format: arcadia.pet-preset

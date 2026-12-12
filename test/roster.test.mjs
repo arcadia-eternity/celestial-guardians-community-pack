@@ -4,6 +4,16 @@ import test from 'node:test'
 
 const read = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'))
 
+test('推荐配置装备所属精灵的纹章', async () => {
+  const { data } = await read('../dist/content.json')
+  assert.ok(data.presets.length)
+  for (const preset of data.presets) {
+    const pet = data.species.find(row => `celestial-guardians-community:${row.id}` === preset.species)
+    const { projectId, id } = pet.emblem[0].$ref
+    assert.equal(preset.fields.emblem, `${projectId}:${id}`, preset.id)
+  }
+})
+
 test('进化形态继承已学招式并解锁自己的技能', async () => {
   const { data } = await read('../dist/content.json')
   const byNumber = new Map(data.species.map(pet => [pet.num, pet]))
