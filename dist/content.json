@@ -3400,7 +3400,7 @@
             "celestial-guardians-community:skill_dakongyi"
           ],
           "ability": "celestial-guardians-community:mark_ability_buqu",
-          "emblem": null,
+          "emblem": "celestial-guardians-community:mark_emblem_juexi",
           "inheritedSkill": null
         }
       },
@@ -3429,7 +3429,7 @@
             "celestial-guardians-community:skill_batianhuxiaoji"
           ],
           "ability": "celestial-guardians-community:mark_ability_badao",
-          "emblem": null,
+          "emblem": "celestial-guardians-community:mark_emblem_boming",
           "inheritedSkill": null
         }
       }
