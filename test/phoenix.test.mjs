@@ -74,7 +74,7 @@ test('短连击落空时仍回复体力 怒气和强化只触发一次', async t
     a.currentRage = 100
     a.activePet.currentHp = 100
     const events = await round('guixiumangzhong')
-    assert.equal(data(events, 'SKILL_MISS').length, 1)
+    assert.equal(data(events, 'SKILL_MISS').length, count)
     assert.equal(a.activePet.currentHp, 100 + (healed ? Math.floor(a.activePet.stat.maxHp * 17 / 100) : 0))
   }
   for (const [id, stat] of [['liuxiuhuohui','spa'], ['zhenxiucaiwei','spe']]) {
