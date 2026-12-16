@@ -10,7 +10,7 @@ setGlobalLogger({ debug() {}, info() {}, warn() {}, error() {} })
 before(async () => { project = await prepareContentPack(process.cwd(), { environmentId: 'baseline' }) }, { timeout: 180000 })
 after(async () => { await project?.dispose() })
 
-async function pair(t, skills, { fast = false, rivalSkills = ['skill_chongzhuang'] } = {}) {
+async function pair(t, skills, { fast = false, reserve = false, rivalSkills = ['skill_chongzhuang'] } = {}) {
   const players = project.defaultPlayers()
   for (const [i, player] of players.entries()) {
     const template = player.team[0]
@@ -24,6 +24,7 @@ async function pair(t, skills, { fast = false, rivalSkills = ['skill_chongzhuang
       evs: { ...template.evs, spe: (i === 0) === fast ? 252 : 0 },
     }]
   }
+  if (reserve) players[0].team.push({ ...players[0].team[0], id: undefined })
   const battle = await project.createBattle('tortoise-skills', { players, runtimeIds: true })
   const events = []
   battle.random = () => 0.5
@@ -39,8 +40,13 @@ async function pair(t, skills, { fast = false, rivalSkills = ['skill_chongzhuang
   async function round(left, right) {
     const start = events.length
     const next = nextTurn(battle)
-    for (const [player, id] of [[a, left && move(left)], [b, right]]) {
-      if (id) {
+    for (const [player, name] of [[a, left], [b, right]]) {
+      if (name === 'switch') {
+        const replacement = player.team.find(pet => pet !== player.activePet && pet.isAlive)
+        assert.ok(replacement)
+        assert.ok(battle.setSelection({ type: 'switch-pet', player: player.id, pet: replacement.id }))
+      } else if (name) {
+        const id = player === a ? move(name) : name
         const skill = player.activePet.skills.find(s => s.baseId === id)
         assert.ok(skill, id)
         assert.ok(battle.setSelection({ type: 'use-skill', player: player.id, skill: skill.id,
@@ -176,4 +182,18 @@ test('玄之净化清除敌方强化 玄云硬甲清除弱化并提供五回合�
     await round()
   }
   assert.equal(Boolean(active(a.activePet, 'mark_mianyiyichang')), false)
+})
+
+test('尖刺背甲换场保留在原精灵身上', async t => {
+  const { a, round } = await pair(t, ['jiancibeijia'], { reserve: true })
+  const pet = a.activePet
+  a.currentRage = 100
+  await round('jiancibeijia')
+  const shell = active(pet, mark('jiancibeijia'))
+  assert.ok(shell)
+  await round('switch')
+  assert.equal(active(a.activePet, mark('jiancibeijia')), undefined)
+  await round('switch')
+  assert.equal(a.activePet, pet)
+  assert.equal(active(pet, mark('jiancibeijia'))?.id, shell.id)
 })

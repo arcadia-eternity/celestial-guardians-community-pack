@@ -29,6 +29,7 @@
 - id: mark_jiancibeijia
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: reflect-quarter-if-attacker-first
       definitionId:
