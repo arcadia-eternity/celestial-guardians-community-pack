@@ -18,7 +18,7 @@
     "mcp": "arcadia-content-mcp ."
   },
   "devDependencies": {
-    "@arcadia-eternity/content-sdk": "6.25.0",
+    "@arcadia-eternity/content-sdk": "6.29.0",
     "@types/node": "26.6.6",
     "fflate": "0.8.3",
     "typescript": "6.0.3"
