@@ -3252,7 +3252,8 @@
       {
         "id": "mark_jiancibeijia",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
