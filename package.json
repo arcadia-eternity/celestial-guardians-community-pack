@@ -1,16 +1,15 @@
 {
   "name": "@arcadia-eternity/celestial-guardians-community",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "type": "module",
   "private": true,
   "files": [
-    "dist",
-    "content-groups.yaml"
+    "dist"
   ],
   "scripts": {
     "rename": "arcadia-content rename",
     "check": "arcadia-content check",
-    "build": "arcadia-content build",
+    "build": "arcadia-content build && node scripts/build-groups.mjs",
     "test": "npm run build && node --test test/*.test.mjs",
     "demo": "npm run build && arcadia-content demo",
     "preview": "npm run build && arcadia-content preview",
@@ -22,7 +21,8 @@
     "@arcadia-eternity/content-sdk": "6.29.0",
     "@types/node": "26.6.6",
     "fflate": "0.8.3",
-    "typescript": "6.0.3"
+    "typescript": "6.0.3",
+    "yaml": "2.9.1"
   },
   "arcadiaDisplayName": {
     "defaultLocale": "zh-CN",

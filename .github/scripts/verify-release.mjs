@@ -49,6 +49,9 @@ try {
     await mkdir(dirname(join(staged, file)), { recursive: true })
     await cp(join(built, file), join(staged, file))
   }
+  await run(process.execPath, ['scripts/build-groups.mjs', join(staged, 'dist')])
+  manifest.files.push('dist/content-groups.json')
+  manifest.files.sort()
   await writeFile(join(staged, 'package.json'), JSON.stringify(manifest, null, 2) + '\n')
   const { stdout: packed } = await npm(['pack', '--json', '--ignore-scripts', '--pack-destination', temporary], staged)
   const [result] = JSON.parse(packed)
