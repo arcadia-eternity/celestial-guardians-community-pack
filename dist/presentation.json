@@ -1897,7 +1897,7 @@
         },
         "skill_dakongyi": {
           "name": "大空翼",
-          "description": "必中 5%使对手<mark>mark_hunluan</mark>"
+          "description": "<guaranteedHit>必中</guaranteedHit> 5%使对手<mark>mark_hunluan</mark>"
         },
         "skill_qiangshituxi": {
           "name": "强势突袭",
@@ -1957,7 +1957,7 @@
         },
         "skill_qiankundanuoyi": {
           "name": "乾坤大挪移",
-          "description": "必中 5%使对手<mark>mark_hunmi</mark>"
+          "description": "<guaranteedHit>必中</guaranteedHit> 5%使对手<mark>mark_hunmi</mark>"
         },
         "skill_shaqichongzhuang": {
           "name": "煞气冲撞",
