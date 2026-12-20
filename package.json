@@ -4,7 +4,8 @@
   "type": "module",
   "private": true,
   "files": [
-    "dist"
+    "dist",
+    "content-groups.yaml"
   ],
   "scripts": {
     "rename": "arcadia-content rename",
