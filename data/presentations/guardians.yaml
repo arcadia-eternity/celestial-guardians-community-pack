@@ -198,16 +198,12 @@
   target:
     kind: marks
     id: mark_ability_badao
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1182
 - id: mark_emblem_boming
   target:
     kind: marks
     id: mark_emblem_boming
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300182
 - id: pet_safei
   target:
     kind: species
@@ -393,16 +389,12 @@
   target:
     kind: marks
     id: mark_ability_buqu
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1191
 - id: mark_emblem_juexi
   target:
     kind: marks
     id: mark_emblem_juexi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300191
 - id: mark_fudan
   target:
     kind: marks
@@ -598,16 +590,12 @@
   target:
     kind: marks
     id: mark_ability_beici
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1211
 - id: mark_emblem_xuexi
   target:
     kind: marks
     id: mark_emblem_xuexi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300211
 - id: mark_jiancibeijia
   target:
     kind: marks
@@ -828,16 +816,12 @@
   target:
     kind: marks
     id: mark_ability_shenghuo
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1252
 - id: mark_emblem_lingyan
   target:
     kind: marks
     id: mark_emblem_lingyan
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300252
 - id: mark_huoqueling
   target:
     kind: marks

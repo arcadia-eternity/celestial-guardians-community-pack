@@ -238,3 +238,35 @@
   kind: image
   source: https://seer2-resource.yuuinih.com/png/markImage/3761.png
   sha256: fe7ccc8f0e425f9b04fc16a027acd320d7d36f753cbb1dab8393c7b66a13ca5f
+- id: feature-icon-1182
+  kind: image
+  source: https://seer2-resource.yuuinih.com/png/feature/1182.png
+  sha256: 61ce9dc0d14101e17641316a7d56e8118754da715c171b3bc09ade1dd8fd3b62
+- id: emblem-icon-300182
+  kind: image
+  source: https://seer2-resource.yuuinih.com/png/emblem/300182.png
+  sha256: d892ef54384dd23536c871f3409d894cd4a383965a9e171ca8e968c571c00b0b
+- id: feature-icon-1191
+  kind: image
+  source: https://seer2-resource.yuuinih.com/png/feature/1191.png
+  sha256: 29ba7002d517d24fa24466823a16d1762aa2d823c3829ea4a069bd4e93a05d37
+- id: emblem-icon-300191
+  kind: image
+  source: https://seer2-resource.yuuinih.com/png/emblem/300191.png
+  sha256: 47f3900dc81ad206c0bcc709a5c59f6813155f0efa4f1aeec02320b0b5957ec1
+- id: feature-icon-1211
+  kind: image
+  source: https://seer2-resource.yuuinih.com/png/feature/1211.png
+  sha256: 20735e2efc328c27389a209e922408bb15127fb6b666c0dd00ee288d260a9344
+- id: emblem-icon-300211
+  kind: image
+  source: https://seer2-resource.yuuinih.com/png/emblem/300211.png
+  sha256: 5a8d28ee64e2a41bf32fd33c02bc6ff44d6c05fcbb0ea8e0551ec652591a21d9
+- id: feature-icon-1252
+  kind: image
+  source: https://seer2-resource.yuuinih.com/png/feature/1252.png
+  sha256: 71a6189b3f21fc98fadb7860dcce1fd71e96aaee9c2f4637a825c53b69d16350
+- id: emblem-icon-300252
+  kind: image
+  source: https://seer2-resource.yuuinih.com/png/emblem/300252.png
+  sha256: 9600d248f2d00acbbb8acbc0348bb838da0602e8f506b8958482c35fa3e3ce03
