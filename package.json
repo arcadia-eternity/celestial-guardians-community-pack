@@ -1,6 +1,6 @@
 {
   "name": "@arcadia-eternity/celestial-guardians-community",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "天宫四宿社区复刻包",
   "license": "MIT",
   "type": "module",
@@ -35,6 +35,7 @@
     "LICENSE",
     "README.md",
     "dist/arcadia-effects.json",
+    "dist/content-groups.json",
     "dist/content.json",
     "dist/presentation.json",
     "package.json",
