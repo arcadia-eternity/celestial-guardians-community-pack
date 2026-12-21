@@ -79,7 +79,7 @@ export class BurnOnAttackHit {
       apply(ctx) {
         if (
           conditions.ownerUsesSkill(ctx) &&
-          ctx.parent.currentHitCount === 1 &&
+          ctx.parent.landedHitCount === 1 &&
           ctx.parent.category !== 'Status' &&
           ctx.parent.actualTarget &&
           conditions.chance(chance)(ctx)
@@ -96,12 +96,11 @@ export class BurnOwnerOnCritical {
     return defineCodeEffect({
       id: content.id('burn-owner-on-critical'),
       sourceKind: 'petMark',
-      triggers: [T.OnHit],
+      triggers: [T.AfterSkillHits],
       when: ctx =>
         conditions.ownerUsesSkill(ctx) &&
         ctx.parent.category !== 'Status' &&
-        ctx.parent.crit &&
-        ctx.parent.currentHitCount === 1,
+        ctx.parent.crit,
       apply: targets.ownerPet.apply(ops.addMark(mark(content, 'mark_shaoshang'))),
     })
   }
@@ -156,7 +155,7 @@ export class GrantExtraStrike {
         },
       ],
       apply(ctx) {
-        if (conditions.selfUsesSkill(ctx) && ctx.parent.currentHitCount === 1 && conditions.chance(chance)(ctx))
+        if (conditions.selfUsesSkill(ctx) && ctx.parent.landedHitCount === 1 && conditions.chance(chance)(ctx))
           ops.addMark(mark(content, content.id('mark_lianji_xiayicigongji')))(ctx, [ctx.parent.pet])
       },
     })
@@ -172,7 +171,7 @@ export class AddRageDamage {
       triggers: [T.OnHit],
       operations: [{ operation: 'dealDamage', target: 'skillTarget' }],
       apply(ctx) {
-        if (conditions.selfUsesSkill(ctx) && ctx.parent.actualTarget && ctx.parent.currentHitCount === 1)
+        if (conditions.selfUsesSkill(ctx) && ctx.parent.actualTarget && ctx.parent.landedHitCount === 1)
           ops.dealDamage(ctx.parent.origin.currentRage)(ctx, [ctx.parent.actualTarget])
       },
     })
@@ -188,7 +187,7 @@ export class ConvertHpToPower {
       triggers: [T.BeforeHit],
       operations: ['addPower', 'assign'],
       apply(ctx) {
-        if (!conditions.selfUsesSkill(ctx) || ctx.parent.currentHitCount !== 1) return
+        if (!conditions.selfUsesSkill(ctx) || ctx.parent.landedHitCount !== 1) return
         const pet = ctx.parent.pet
         if (pet.currentHp * 2 >= pet.stat.maxHp) return
         ops.addPower(pet.currentHp - 1)(ctx, [ctx.parent])
@@ -200,6 +199,10 @@ export class ConvertHpToPower {
 
 function firstShortCombo(ctx: Frame<T.BeforeHit | T.OnMiss>) {
   return conditions.selfUsesSkill(ctx) && ctx.parent.multihitResult < 4 && ctx.parent.currentHitCount === 1
+}
+
+function firstLandedShortCombo(ctx: Frame<T.BeforeHit>) {
+  return conditions.selfUsesSkill(ctx) && ctx.parent.multihitResult < 4 && ctx.parent.landedHitCount === 1
 }
 
 @effect({ id: 'heal-on-short-combo', sourceKind: 'skill' })
@@ -305,7 +308,7 @@ export class LowerSpeedOnShortComboHit {
       id: content.id('lower-speed-on-short-combo-hit'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
-      when: ctx => Boolean(firstShortCombo(ctx)),
+      when: ctx => Boolean(firstLandedShortCombo(ctx)),
       apply: targets.skillTarget.apply(ops.changeStatStage('spe', -1)),
     })
   }
@@ -318,7 +321,7 @@ export class LowerAttackOnShortComboHit {
       id: content.id('lower-attack-on-short-combo-hit'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
-      when: ctx => Boolean(firstShortCombo(ctx)),
+      when: ctx => Boolean(firstLandedShortCombo(ctx)),
       apply: targets.skillTarget.apply(ops.changeStatStage('atk', -1)),
     })
   }

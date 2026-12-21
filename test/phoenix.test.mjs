@@ -174,3 +174,21 @@ test('圣火在战败时施加烧伤且只封锁对手一回合', async t => {
   const normal = await round(undefined, move('quansuo'))
   assert.ok(data(normal, 'SKILL_USE').some(e => e.user === b.activePet.id))
 })
+
+test('张宿与翼宿首击落空后仍在首次命中时弱化一次', async t => {
+  const { a, b, battle, round } = await scenario(t, ['zhangxiuzhiyan', 'yixiuchiyu'])
+  const original = battle.randomInt.bind(battle)
+  battle.randomInt = (lo, hi) => lo === 2 && hi === 5 ? 3 : original(lo, hi)
+  battle.registerListener(event => {
+    if (event.type === 'SKILL_MISS') battle.random = () => 0.5
+  })
+  for (const [id, stat] of [['zhangxiuzhiyan', 'spe'], ['yixiuchiyu', 'atk']]) {
+    a.currentRage = 100
+    b.activePet.currentHp = b.activePet.stat.maxHp
+    battle.random = () => 0.99
+    const events = await round(id)
+    assert.equal(data(events, 'SKILL_MISS').length, 1)
+    const drop = b.activePet.marks.find(m => m.baseId === 'stat_stage_' + stat + '_down')
+    assert.equal(drop?.level, -1, id)
+  }
+})
