@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "id": "baseline",
-  "name": "基础包 6.12.0",
+  "name": "基础包 7.3.0",
   "packages": {
-    "@arcadia-eternity/data-pack-base": "6.12.0"
+    "@arcadia-eternity/data-pack-base": "7.3.0"
   },
   "sources": [],
   "rules": {

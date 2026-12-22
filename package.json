@@ -18,7 +18,7 @@
     "mcp": "arcadia-content-mcp ."
   },
   "devDependencies": {
-    "@arcadia-eternity/content-sdk": "6.29.0",
+    "@arcadia-eternity/content-sdk": "7.5.0",
     "@types/node": "26.6.6",
     "fflate": "0.8.3",
     "typescript": "6.0.3",
@@ -49,9 +49,9 @@
   },
   "engines": {
     "node": ">=24 <25",
-    "arcadia": "^6.29.0 || ^7.0.0"
+    "arcadia": "^7.0.1"
   },
   "dependencies": {
-    "@arcadia-eternity/data-pack-base": "^6.12.0 || ^7.0.0"
+    "@arcadia-eternity/data-pack-base": "^7.0.0"
   }
 }
