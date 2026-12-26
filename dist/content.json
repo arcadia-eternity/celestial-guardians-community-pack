@@ -3271,7 +3271,8 @@
       {
         "id": "mark_lianji_xiayicigongji",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -3329,7 +3330,8 @@
       {
         "id": "mark_yuanqihuidang",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {

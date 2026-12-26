@@ -1767,7 +1767,7 @@
         },
         "mark_yuanqihuidang": {
           "name": "元气回荡",
-          "description": "<rage>恢复受到伤害50%的怒气</rage>"
+          "description": "<rage>恢复受到伤害50%的怒气</rage>。换场保留"
         },
         "mark_sudujiangdi": {
           "name": "速度降低",
@@ -1787,7 +1787,7 @@
         },
         "mark_lianji_xiayicigongji": {
           "name": "连击",
-          "description": "下一次攻击技能<buff>连击+1</buff>"
+          "description": "下一次攻击技能<buff>连击+1</buff>。换场保留"
         }
       },
       "skill": {
