@@ -115,6 +115,24 @@ test('元气转换治愈75点且降速只保留当回合 元气回荡只兑换�
   assert.equal(a.currentRage, a.activePet.stat.ragePerTurn + Math.floor(hit.hpLoss * 49 / a.activePet.stat.maxHp) + Math.floor(hit.hpLoss / 2))
 })
 
+test('玄武换下后队友受击不消耗元气回荡，换回后受击才消耗', async t => {
+  const { a, round } = await pair(t, ['yuanqihuidang'], { reserve: true })
+  const owner = a.activePet
+  const id = mark('yuanqihuidang')
+  a.currentRage = 100
+  await round('yuanqihuidang')
+  const stored = active(owner, id)
+  assert.ok(stored)
+  await round('switch', 'skill_chongzhuang')
+  assert.equal(active(a.activePet, id), undefined)
+  assert.equal(active(owner, id)?.id, stored.id)
+  await round('switch')
+  assert.equal(a.activePet, owner)
+  assert.equal(active(owner, id)?.id, stored.id)
+  await round(undefined, 'skill_chongzhuang')
+  assert.equal(active(owner, id), undefined)
+})
+
 test('元气冲撞与煞气冲撞分别按扣费后的剩余和空白怒气追加暴击率', async t => {
   const { a, b, round } = await pair(t, ['yuanqichongzhuang', 'shaqichongzhuang'])
   for (const [skill, startingRage, critical] of [

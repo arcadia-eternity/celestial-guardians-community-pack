@@ -39,6 +39,7 @@
 - id: mark_lianji_xiayicigongji
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: add-hit-to-next-attack
       definitionId:

@@ -40,6 +40,7 @@
 - id: mark_yuanqihuidang
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: gain-half-next-damage-as-rage
       definitionId:

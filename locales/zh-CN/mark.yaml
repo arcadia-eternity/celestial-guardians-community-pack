@@ -30,7 +30,7 @@ mark_jiancibeijia:
   description: 后出手时反弹受到伤害的<damage>25%</damage> 上限600点
 mark_yuanqihuidang:
   name: 元气回荡
-  description: <rage>恢复受到伤害50%的怒气</rage>
+  description: <rage>恢复受到伤害50%的怒气</rage>。换场保留
 mark_sudujiangdi:
   name: 速度降低
   description: 当回合<debuff>速度值降低75点</debuff>
@@ -45,4 +45,4 @@ mark_huoqueling:
   description: 若造成暴击则使自己<mark>mark_shaoshang</mark>
 mark_lianji_xiayicigongji:
   name: 连击
-  description: 下一次攻击技能<buff>连击+1</buff>
+  description: 下一次攻击技能<buff>连击+1</buff>。换场保留
