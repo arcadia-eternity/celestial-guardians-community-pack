@@ -240,7 +240,7 @@ export class DropRandomAttackAfterLargeHit {
         if (
           loss <= 100 ||
           !conditions.selfBeDamaged(ctx) ||
-          !conditions.skillActorDiffersFromOwner(ctx) ||
+          ctx.read(targets.damageOriginPet.first())?.owner !== ctx.read(targets.opponentPlayer.first()) ||
           ctx.parent.origin.trigger === 'effect'
         )
           return
