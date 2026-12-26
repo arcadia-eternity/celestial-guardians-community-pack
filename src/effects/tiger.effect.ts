@@ -104,7 +104,7 @@ export class RestoreRageAfterOpponent {
       sourceKind: 'skill',
       triggers: [T.OnHit],
       when: ctx => Boolean(conditions.selfUsesSkill(ctx) && afterOpponent(ctx)),
-      apply: targets.selfPlayer.apply(ops.addRage(30)),
+      apply: targets.ownerPet.apply(ops.addRage(30)),
     })
   }
 }
@@ -251,7 +251,7 @@ export class HealAtHighRage {
   }
 
   static record(ctx: Frame<T.OnSkillAttempt>) {
-    if (conditions.selfUsesSkill(ctx)) ctx.ops.setEffectState(rageAtAttempt, ctx.parent.origin.currentRage)
+    if (conditions.selfUsesSkill(ctx)) ctx.ops.setEffectState(rageAtAttempt, ctx.parent.pet.currentRage)
   }
   static heal(ctx: Frame<T.OnHit>) {
     if (conditions.selfUsesSkill(ctx) && ctx.getEffectState(rageAtAttempt) > 70)

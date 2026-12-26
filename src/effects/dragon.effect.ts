@@ -273,9 +273,9 @@ export class RagePerWeakening {
       sourceKind: 'skill',
       triggers: [T.OnHit],
       markRelations: [{ operation: 'check', target: 'self', markId: drops }],
-      operations: [{ operation: 'addRage', target: 'selfPlayer' }],
+      operations: [{ operation: 'addRage', target: 'self' }],
       apply(ctx) {
-        if (conditions.selfUsesSkill(ctx)) ops.addRage(20 * stages(ctx.parent.pet, 'down'))(ctx, [ctx.parent.origin])
+        if (conditions.selfUsesSkill(ctx)) ops.addRage(20 * stages(ctx.parent.pet, 'down'))(ctx, [ctx.parent.pet])
       },
     })
   }

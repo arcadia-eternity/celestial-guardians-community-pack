@@ -172,7 +172,7 @@ export class AddRageDamage {
       operations: [{ operation: 'dealDamage', target: 'skillTarget' }],
       apply(ctx) {
         if (conditions.selfUsesSkill(ctx) && ctx.parent.actualTarget && ctx.parent.landedHitCount === 1)
-          ops.dealDamage(ctx.parent.origin.currentRage)(ctx, [ctx.parent.actualTarget])
+          ops.dealDamage(ctx.parent.pet.currentRage)(ctx, [ctx.parent.actualTarget])
       },
     })
   }

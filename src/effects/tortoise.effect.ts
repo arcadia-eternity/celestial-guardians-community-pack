@@ -5,6 +5,7 @@ import {
   targets,
   EffectTrigger as T,
   type baseMarkId,
+  type Pet,
   type EffectModuleContext,
   defineCodeEffect,
   numberParam,
@@ -93,7 +94,7 @@ export class CritPerRemainingRage {
       triggers: [T.AfterUseSkillCheck],
       operations: ['addCritRate'],
       apply(ctx) {
-        if (conditions.selfUsesSkill(ctx)) ops.addCritRate(ctx.parent.origin.currentRage)(ctx, [ctx.parent])
+        if (conditions.selfUsesSkill(ctx)) ops.addCritRate(ctx.parent.pet.currentRage)(ctx, [ctx.parent])
       },
     })
   }
@@ -132,8 +133,9 @@ export class CritPerMissingRage {
       operations: ['addCritRate'],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
-        const player = ctx.parent.origin
-        ops.addCritRate(player.maxRage - player.currentRage)(ctx, [ctx.parent])
+        const pet: Pet & { maxRage?: number } = ctx.parent.pet
+        const limit = pet.maxRage ?? ctx.parent.origin.maxRage
+        ops.addCritRate(limit - pet.currentRage)(ctx, [ctx.parent])
       },
     })
   }
