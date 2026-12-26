@@ -13,6 +13,10 @@ import {
   type Pet,
 } from '@arcadia-eternity/content-sdk'
 
+const combatStats = ['atk', 'def', 'spa', 'spd', 'spe'] as const
+const boosts = combatStats.map(stat => 'stat_stage_' + stat + '_up')
+const drops = combatStats.map(stat => 'stat_stage_' + stat + '_down')
+
 function stages(pet: Pet | undefined, direction: 'up' | 'down') {
   return (
     pet?.marks.reduce((total, mark) => {
@@ -55,6 +59,7 @@ export class ReduceIncomingDamageWhileWeakened {
       id: content.id('reduce-incoming-damage-while-weakened'),
       sourceKind: 'petMark',
       triggers: [T.OnBeforeCalculateDamage],
+      markRelations: [{ operation: 'check', target: 'self', markId: drops }],
       when: ctx => Boolean(conditions.selfBeDamaged(ctx) && stages(ctx.parent.target, 'down') > 0),
       apply: contexts.damage.apply(ops.modifyDamage({ percent: -20, delta: 0 })),
     })
@@ -69,6 +74,7 @@ export class BoostDamageAgainstStrengthened {
       id: content.id('boost-damage-against-strengthened'),
       sourceKind: 'petMark',
       triggers: [T.OnBeforeCalculateDamage],
+      markRelations: [{ operation: 'check', target: 'opponent', markId: boosts }],
       parameters: { damagePercent },
       operations: [{ operation: 'modifyDamage', parameters: { damagePercent } }],
       apply(ctx) {
@@ -167,6 +173,7 @@ export class ExtraHitsPerTargetBoost {
       id: content.id('extra-hits-per-target-boost'),
       sourceKind: 'skill',
       triggers: [T.AfterUseSkillCheck],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: boosts }],
       operations: ['setMultihit'],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
@@ -200,6 +207,7 @@ export class PowerPerWeakening {
       id: content.id('power-per-weakening'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
+      markRelations: [{ operation: 'check', target: 'self', markId: drops }],
       operations: ['addPower'],
       apply(ctx) {
         if (conditions.selfUsesSkill(ctx))
@@ -264,6 +272,7 @@ export class RagePerWeakening {
       id: content.id('rage-per-weakening'),
       sourceKind: 'skill',
       triggers: [T.OnHit],
+      markRelations: [{ operation: 'check', target: 'self', markId: drops }],
       operations: [{ operation: 'addRage', target: 'selfPlayer' }],
       apply(ctx) {
         if (conditions.selfUsesSkill(ctx)) ops.addRage(20 * stages(ctx.parent.pet, 'down'))(ctx, [ctx.parent.origin])

@@ -146,6 +146,7 @@ export class HitsPerDefenseBoost {
       id: content.id('hits-per-defense-boost'),
       sourceKind: 'skill',
       triggers: [T.AfterUseSkillCheck],
+      markRelations: [{ operation: 'check', target: 'self', markId: ['stat_stage_def_up', 'stat_stage_spd_up'] }],
       operations: ['setMultihit'],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
@@ -229,7 +230,9 @@ export class DropRandomAttackAfterLargeHit {
       sourceKind: 'petMark',
       triggers: [T.OnDamage],
       parameters: { triggerChance, attackChance },
-      operations: [{ operation: 'changeStatStage', direction: 'down' }],
+      operations: (['atk', 'spa'] as const).map(
+        stat => ({ operation: 'changeStatStage', stat, direction: 'down', parameters: { triggerChance } }) as const,
+      ),
       apply(ctx) {
         const loss = ctx.parent.result?.hpLoss ?? 0
         if (
