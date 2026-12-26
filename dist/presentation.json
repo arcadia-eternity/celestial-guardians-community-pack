@@ -1727,55 +1727,55 @@
       "mark": {
         "mark_danchanxinjing": {
           "name": "胆颤心惊",
-          "description": "无法闪避攻击技能且无法暴击"
+          "description": "<debuff>无法闪避攻击技能</debuff>且<debuff>无法暴击</debuff>"
         },
         "mark_ability_badao": {
           "name": "霸道",
-          "description": "出场首回合先制+1且<guaranteedHit>必中</guaranteedHit>"
+          "description": "出场首回合<buff>先制+1</buff>且<guaranteedHit>必中</guaranteedHit>"
         },
         "mark_emblem_boming": {
           "name": "搏命",
-          "description": "体力为1时恢复自身30点怒气"
+          "description": "体力为1时<rage>恢复自身30点怒气</rage>"
         },
         "mark_ability_buqu": {
           "name": "不屈",
-          "description": "具有弱化时受到伤害减少20%"
+          "description": "具有弱化时<damage>受到伤害减少20%</damage>"
         },
         "mark_emblem_juexi": {
           "name": "绝袭",
-          "description": "对手具有强化时自身造成伤害增加15%"
+          "description": "对手具有强化时自身<damage>造成伤害增加15%</damage>"
         },
         "mark_fudan": {
           "name": "负担",
-          "description": "非必杀增加5点怒气消耗"
+          "description": "非必杀<rage>增加5点怒气</rage>消耗"
         },
         "mark_songyong": {
           "name": "怂恿",
-          "description": "暴击时弱化自身双攻1级"
+          "description": "暴击时<debuff>弱化自身双攻1级</debuff>"
         },
         "mark_ability_beici": {
           "name": "背刺",
-          "description": "受到伤害＞100点时30%弱化对手双攻中的1级"
+          "description": "受到伤害＞100点时30%<debuff>弱化对手双攻中的1级</debuff>"
         },
         "mark_emblem_xuexi": {
           "name": "血袭",
-          "description": "造成伤害＜100点时恢复自身30点体力"
+          "description": "造成伤害＜100点时<heal>恢复自身30点体力</heal>"
         },
         "mark_jiancibeijia": {
           "name": "尖刺背甲",
-          "description": "后出手时反弹受到伤害的25% 上限600点"
+          "description": "后出手时反弹受到伤害的<damage>25%</damage> 上限600点"
         },
         "mark_yuanqihuidang": {
           "name": "元气回荡",
-          "description": "恢复受到伤害50%的怒气"
+          "description": "<rage>恢复受到伤害50%的怒气</rage>"
         },
         "mark_sudujiangdi": {
           "name": "速度降低",
-          "description": "当回合速度值降低75点"
+          "description": "当回合<debuff>速度值降低75点</debuff>"
         },
         "mark_ability_shenghuo": {
           "name": "圣火",
-          "description": "战败时使对手<mark>mark_shaoshang</mark>且无法行动"
+          "description": "战败时使对手<mark>mark_shaoshang</mark>且<debuff>无法行动</debuff>"
         },
         "mark_emblem_lingyan": {
           "name": "灵焰",
@@ -1787,17 +1787,17 @@
         },
         "mark_lianji_xiayicigongji": {
           "name": "连击",
-          "description": "下一次攻击技能连击+1"
+          "description": "下一次攻击技能<buff>连击+1</buff>"
         }
       },
       "skill": {
         "skill_siken": {
           "name": "撕啃",
-          "description": "5%弱化对手物防1级"
+          "description": "5%<debuff>弱化对手物防1级</debuff>"
         },
         "skill_zhanhou": {
           "name": "战吼",
-          "description": "强化自身物攻1级"
+          "description": "<buff>强化自身物攻1级</buff>"
         },
         "skill_baqi": {
           "name": "霸气",
@@ -1805,31 +1805,31 @@
         },
         "skill_fenlizhuiji": {
           "name": "奋力追击",
-          "description": "先出手时暴击率增加50%"
+          "description": "先出手时<buff>暴击率增加50%</buff>"
         },
         "skill_bianxiangtuxi": {
           "name": "变相突袭",
-          "description": "先出手时附加对手最大体力13%的伤害 不超过自身最大体力"
+          "description": "先出手时<damage>附加对手最大体力13%的伤害</damage> 不超过自身最大体力"
         },
         "skill_huxiao": {
           "name": "虎啸",
-          "description": "强化自身物防1级 对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时额外强化自身物攻1级"
+          "description": "<buff>强化自身物防1级</buff> 对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时额外<buff>强化自身物攻1级</buff>"
         },
         "skill_xunumanxi": {
           "name": "蓄怒蛮袭",
-          "description": "后出手时恢复自身30点怒气"
+          "description": "后出手时<rage>恢复自身30点怒气</rage>"
         },
         "skill_yemanchandou": {
           "name": "野蛮缠斗",
-          "description": "后出手时附加对手造成的35%伤害"
+          "description": "后出手时<damage>附加对手造成的35%伤害</damage>"
         },
         "skill_lizhaosilie": {
           "name": "利爪撕裂",
-          "description": "对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时造成伤害不低于100点"
+          "description": "对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时<damage>造成伤害不低于100点</damage>"
         },
         "skill_fenlipoji": {
           "name": "奋力迫击",
-          "description": "对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时无视对手双防强化"
+          "description": "对手具有<mark>celestial-guardians-community:mark_danchanxinjing</mark>时<buff>无视对手双防强化</buff>"
         },
         "skill_menghuyizhi": {
           "name": "猛虎意志",
@@ -1841,23 +1841,23 @@
         },
         "skill_wangmingzhuiji": {
           "name": "亡命追击",
-          "description": "体力＜25%时威力2倍"
+          "description": "体力＜25%时<damage>威力2倍</damage>"
         },
         "skill_baonupanju": {
           "name": "暴怒盘踞",
-          "description": "怒气＞70点时恢复自身最大体力的17%"
+          "description": "<rage>怒气＞70点</rage>时<heal>恢复自身最大体力的17%</heal>"
         },
         "skill_shixueboji": {
           "name": "嗜血搏击",
-          "description": "恢复造成伤害25%的体力"
+          "description": "<heal>恢复造成伤害25%的体力</heal>"
         },
         "skill_pinsiyibo": {
           "name": "拼死一搏",
-          "description": "先制+1 无视Miss使自身体力为1点 体力为1点时无效"
+          "description": "<buff>先制+1</buff> 无视Miss使自身<damage>体力为1点</damage> 体力为1点时无效"
         },
         "skill_panxuan_tegong": {
           "name": "盘旋",
-          "description": "强化自身特攻1级"
+          "description": "<buff>强化自身特攻1级</buff>"
         },
         "skill_konghejianxiao": {
           "name": "恐吓尖啸",
@@ -1865,7 +1865,7 @@
         },
         "skill_jieshituxi": {
           "name": "借势突袭",
-          "description": "对手具有<mark>celestial-guardians-community:mark_fudan</mark>时增加40点威力"
+          "description": "对手具有<mark>celestial-guardians-community:mark_fudan</mark>时<damage>增加40点威力</damage>"
         },
         "skill_songyong": {
           "name": "怂恿",
@@ -1873,7 +1873,7 @@
         },
         "skill_qianggonglianxi": {
           "name": "强攻连袭",
-          "description": "对手每级强化使连击数+1 最多4次"
+          "description": "对手每级强化使<buff>连击数+1</buff> 最多4次"
         },
         "skill_jufengshan": {
           "name": "飓风闪",
@@ -1881,19 +1881,19 @@
         },
         "skill_jianyikongxi": {
           "name": "尖翼空袭",
-          "description": "自身每级弱化增加30点威力 最多4次"
+          "description": "自身每级弱化<damage>增加30点威力</damage> 最多4次"
         },
         "skill_juedituxi": {
           "name": "绝地突袭",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_wuzhuang": {
           "name": "武装",
-          "description": "强化自身特攻物防1级"
+          "description": "<buff>强化自身特攻物防1级</buff>"
         },
         "skill_suodingzhuiji": {
           "name": "锁定追击",
-          "description": "对手具有<mark>celestial-guardians-community:mark_fudan</mark>时必中"
+          "description": "对手具有<mark>celestial-guardians-community:mark_fudan</mark>时<guaranteedHit>必中</guaranteedHit>"
         },
         "skill_dakongyi": {
           "name": "大空翼",
@@ -1901,23 +1901,23 @@
         },
         "skill_qiangshituxi": {
           "name": "强势突袭",
-          "description": "对手具有<mark>celestial-guardians-community:mark_fudan</mark>时暴击率增加35%"
+          "description": "对手具有<mark>celestial-guardians-community:mark_fudan</mark>时<buff>暴击率增加35%</buff>"
         },
         "skill_xunubaofa": {
           "name": "蓄怒爆发",
-          "description": "自身每级弱化恢复自身20点怒气"
+          "description": "自身每级弱化<rage>恢复自身20点怒气</rage>"
         },
         "skill_dikongtuxi": {
           "name": "低空突袭",
-          "description": "具有速度弱化时先制+1且必中"
+          "description": "具有速度弱化时<buff>先制+1</buff>且<guaranteedHit>必中</guaranteedHit>"
         },
         "skill_shanyitouxi": {
           "name": "闪翼偷袭",
-          "description": "恢复自身50点体力"
+          "description": "<heal>恢复自身50点体力</heal>"
         },
         "skill_zhuangjia": {
           "name": "装甲",
-          "description": "强化自身物攻1级"
+          "description": "<buff>强化自身物攻1级</buff>"
         },
         "skill_jiancibeijia": {
           "name": "尖刺背甲",
@@ -1925,7 +1925,7 @@
         },
         "skill_jianesiyao": {
           "name": "尖颚撕咬",
-          "description": "具有<mark>celestial-guardians-community:mark_jiancibeijia</mark>时增加40点威力"
+          "description": "具有<mark>celestial-guardians-community:mark_jiancibeijia</mark>时<damage>增加40点威力</damage>"
         },
         "skill_linweichanrao": {
           "name": "鳞尾缠绕",
@@ -1937,23 +1937,23 @@
         },
         "skill_yuanqichongzhuang": {
           "name": "元气冲撞",
-          "description": "附加怒气值百分比的暴击率"
+          "description": "<buff>附加怒气值百分比的暴击率</buff>"
         },
         "skill_yuanqizhuanhuan": {
           "name": "元气转换",
-          "description": "使自身获得75点<mark>celestial-guardians-community:mark_sudujiangdi</mark>并恢复75点体力"
+          "description": "使自身获得75点<mark>celestial-guardians-community:mark_sudujiangdi</mark>并<heal>恢复75点体力</heal>"
         },
         "skill_xuandichongfeng": {
           "name": "玄地冲锋",
-          "description": "必中"
+          "description": "<guaranteedHit>必中</guaranteedHit>"
         },
         "skill_quansuo": {
           "name": "蜷缩",
-          "description": "强化自身双防1级"
+          "description": "<buff>强化自身双防1级</buff>"
         },
         "skill_xuanyunyingjia": {
           "name": "玄云硬甲",
-          "description": "解除自身弱化并获得异常免疫"
+          "description": "<buff>解除自身弱化</buff>并获得<mark>mark_mianyiyichang</mark>"
         },
         "skill_qiankundanuoyi": {
           "name": "乾坤大挪移",
@@ -1961,27 +1961,27 @@
         },
         "skill_shaqichongzhuang": {
           "name": "煞气冲撞",
-          "description": "附加空白怒气值百分比的暴击率"
+          "description": "<buff>附加空白怒气值百分比的暴击率</buff>"
         },
         "skill_xuanzhijinghua": {
           "name": "玄之净化",
-          "description": "清除对手强化"
+          "description": "<buff>清除对手强化</buff>"
         },
         "skill_quansuogunci": {
           "name": "蜷缩滚刺",
-          "description": "连击2次 自身每级防御类强化使连击数+1 最多5次"
+          "description": "<buff>连击2次</buff> 自身每级防御类强化使<buff>连击数+1</buff> 最多5次"
         },
         "skill_shunxuebeici": {
           "name": "吮血背刺",
-          "description": "恢复造成伤害25%的体力"
+          "description": "<heal>恢复造成伤害25%的体力</heal>"
         },
         "skill_chiyan": {
           "name": "赤炎",
-          "description": "10%弱化对手特防1级"
+          "description": "10%<debuff>弱化对手特防1级</debuff>"
         },
         "skill_huoyin": {
           "name": "火印",
-          "description": "10%弱化对手特攻1级"
+          "description": "10%<debuff>弱化对手特攻1级</debuff>"
         },
         "skill_jingxiulieyan": {
           "name": "井宿烈焰",
@@ -1989,27 +1989,27 @@
         },
         "skill_guixiumangzhong": {
           "name": "鬼宿盲众",
-          "description": "连击2~5次 连击数＜4时无视Miss恢复自身最大体力的17%"
+          "description": "<buff>连击2~5次</buff> 连击数＜4时无视Miss<heal>恢复自身最大体力的17%</heal>"
         },
         "skill_liuxiuhuohui": {
           "name": "柳宿火喙",
-          "description": "连击2~5次 连击数＜4时无视Miss强化自身特攻1级"
+          "description": "<buff>连击2~5次</buff> 连击数＜4时无视Miss<buff>强化自身特攻1级</buff>"
         },
         "skill_xingxiujinjing": {
           "name": "星宿金睛",
-          "description": "清除对手强化"
+          "description": "<buff>清除对手强化</buff>"
         },
         "skill_zhangxiuzhiyan": {
           "name": "张宿炙炎",
-          "description": "连击2~5次 连击数＜4时弱化对手速度1级"
+          "description": "<buff>连击2~5次</buff> 连击数＜4时<debuff>弱化对手速度1级</debuff>"
         },
         "skill_yixiuchiyu": {
           "name": "翼宿炽羽",
-          "description": "连击2~5次 连击数＜4时弱化对手物攻1级"
+          "description": "<buff>连击2~5次</buff> 连击数＜4时<debuff>弱化对手物攻1级</debuff>"
         },
         "skill_zhenxiucaiwei": {
           "name": "轸宿彩尾",
-          "description": "连击2~5次 连击数＜4时无视Miss强化自身速度1级"
+          "description": "<buff>连击2~5次</buff> 连击数＜4时无视Miss<buff>强化自身速度1级</buff>"
         },
         "skill_huoqueling": {
           "name": "火雀灵",
@@ -2017,11 +2017,11 @@
         },
         "skill_huolingnufang": {
           "name": "火翎怒放",
-          "description": "附加自身怒气值的固伤"
+          "description": "<damage>附加自身怒气值的固伤</damage>"
         },
         "skill_ranshaolinghun": {
           "name": "燃烧灵魂",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_liuyushenghuoyan": {
           "name": "六狱圣火焰",
@@ -2029,19 +2029,19 @@
         },
         "skill_shenghuoling": {
           "name": "圣火令",
-          "description": "恢复自身最大体力的25%"
+          "description": "<heal>恢复自身最大体力的25%</heal>"
         },
         "skill_yanleiyu": {
           "name": "焰雷狱",
-          "description": "连击2~5次 连击数＜4时无视Miss恢复自身30点怒气"
+          "description": "<buff>连击2~5次</buff> 连击数＜4时无视Miss<rage>恢复自身30点怒气</rage>"
         },
         "skill_lieyanjuexing": {
           "name": "烈焰觉醒",
-          "description": "强化自身特攻物防1级"
+          "description": "<buff>强化自身特攻物防1级</buff>"
         },
         "skill_shengmingfenhua": {
           "name": "生命焚化",
-          "description": "先制+2 体力＜50%时降至1点并附加等量的威力"
+          "description": "<buff>先制+2</buff> 体力＜50%时降至1点并<damage>附加等量的威力</damage>"
         }
       },
       "species": {
