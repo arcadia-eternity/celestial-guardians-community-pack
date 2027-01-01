@@ -347,8 +347,8 @@ export class BurnWhenOutdamaged {
         const incoming = casts
           .filter(cast => cast.pet.id === own.actualTarget!.id)
           .flatMap(cast => cast.damageSummary?.hits ?? [])
-          .reduce((sum, hit) => sum + (hit.targetId === own.pet.id ? hit.hpLoss : 0), 0)
-        if ((own.damageSummary?.totalHpLoss ?? 0) < incoming)
+          .reduce((sum, hit) => sum + (hit.targetId === own.pet.id ? hit.dealtDamage : 0), 0)
+        if ((own.damageSummary?.hits.reduce((sum, hit) => sum + hit.dealtDamage, 0) ?? 0) < incoming)
           ops.addMark(mark(content, 'mark_shaoshang'))(ctx, [own.actualTarget])
       },
     })

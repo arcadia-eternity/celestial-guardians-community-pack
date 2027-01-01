@@ -264,8 +264,8 @@ export class HealAfterSmallHit {
       parameters: { healAmount },
       operations: [{ operation: 'heal', target: 'self', parameters: { heal: healAmount } }],
       apply(ctx) {
-        const loss = ctx.parent.result?.hpLoss ?? 0
-        if (loss > 0 && loss < 100 && ctx.parent.origin.trigger !== 'effect' && conditions.selfUsesSkill(ctx))
+        const damage = ctx.parent.result?.dealtDamage ?? 0
+        if (damage > 0 && damage < 100 && ctx.parent.origin.trigger !== 'effect' && conditions.selfUsesSkill(ctx))
           targets.ownerPet.apply(ops.heal(healAmount))(ctx)
       },
     })
